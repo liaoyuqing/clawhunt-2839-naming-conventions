@@ -1,0 +1,198 @@
+{
+  "version": "2.0.0",
+  "columns": [
+    {
+      "id": "S1",
+      "name": "资源对接",
+      "domain_en": "resource matching",
+      "intent": "把会员需求与供给侧资源匹配，并路由到跟进人",
+      "names": [
+        {
+          "id": "S1-A",
+          "name_zh": "引荐台",
+          "name_en": "Referral Desk",
+          "pinyin": "yin jian tai",
+          "slug": "yinjiantai",
+          "style": "descriptive"
+        },
+        {
+          "id": "S1-B",
+          "name_zh": "对接厅",
+          "name_en": "Match Room",
+          "pinyin": "dui jie ting",
+          "slug": "duijieting",
+          "style": "descriptive"
+        },
+        {
+          "id": "S1-C",
+          "name_zh": "联脉",
+          "name_en": "Linkline",
+          "pinyin": "lian mai",
+          "slug": "lianmai",
+          "style": "evocative"
+        }
+      ]
+    },
+    {
+      "id": "S2",
+      "name": "活动日历",
+      "domain_en": "event calendar",
+      "intent": "聚合沙龙、走访与课程安排，供会员报名",
+      "names": [
+        {
+          "id": "S2-A",
+          "name_zh": "场次",
+          "name_en": "Sessions",
+          "pinyin": "chang ci",
+          "slug": "changci",
+          "style": "descriptive"
+        },
+        {
+          "id": "S2-B",
+          "name_zh": "会期",
+          "name_en": "Meet Calendar",
+          "pinyin": "hui qi",
+          "slug": "huiqi",
+          "style": "descriptive"
+        },
+        {
+          "id": "S2-C",
+          "name_zh": "聚场",
+          "name_en": "Gather",
+          "pinyin": "ju chang",
+          "slug": "juchang",
+          "style": "evocative"
+        }
+      ]
+    },
+    {
+      "id": "S3",
+      "name": "知识库",
+      "domain_en": "knowledge base",
+      "intent": "沉淀流程文档、模板与操作规范，供一线复用",
+      "names": [
+        {
+          "id": "S3-A",
+          "name_zh": "问库",
+          "name_en": "Askbase",
+          "pinyin": "wen ku",
+          "slug": "wenku",
+          "style": "evocative"
+        },
+        {
+          "id": "S3-B",
+          "name_zh": "经验册",
+          "name_en": "Playbook",
+          "pinyin": "jing yan ce",
+          "slug": "jingyance",
+          "style": "descriptive"
+        },
+        {
+          "id": "S3-C",
+          "name_zh": "答册",
+          "name_en": "Q&A Book",
+          "pinyin": "da ce",
+          "slug": "dace",
+          "style": "descriptive"
+        }
+      ]
+    },
+    {
+      "id": "S4",
+      "name": "空间服务",
+      "domain_en": "space services",
+      "intent": "承载场地预订、房间使用与现场服务",
+      "names": [
+        {
+          "id": "S4-A",
+          "name_zh": "订场",
+          "name_en": "Bookings",
+          "pinyin": "ding chang",
+          "slug": "dingchang",
+          "style": "descriptive"
+        },
+        {
+          "id": "S4-B",
+          "name_zh": "房间簿",
+          "name_en": "Room Ledger",
+          "pinyin": "fang jian bu",
+          "slug": "fangjianbu",
+          "style": "descriptive"
+        },
+        {
+          "id": "S4-C",
+          "name_zh": "场务",
+          "name_en": "Ops Desk",
+          "pinyin": "chang wu",
+          "slug": "changwu",
+          "style": "descriptive"
+        }
+      ]
+    },
+    {
+      "id": "S5",
+      "name": "会员权益",
+      "domain_en": "member benefits",
+      "intent": "展示会员可用的权益、礼遇与使用记录",
+      "names": [
+        {
+          "id": "S5-A",
+          "name_zh": "权益册",
+          "name_en": "Benefits",
+          "pinyin": "quan yi ce",
+          "slug": "quanyice",
+          "style": "descriptive"
+        },
+        {
+          "id": "S5-B",
+          "name_zh": "礼遇单",
+          "name_en": "Privileges",
+          "pinyin": "li yu dan",
+          "slug": "liyudan",
+          "style": "descriptive"
+        },
+        {
+          "id": "S5-C",
+          "name_zh": "会员簿",
+          "name_en": "Member Book",
+          "pinyin": "hui yuan bu",
+          "slug": "huiyuanbu",
+          "style": "descriptive"
+        }
+      ]
+    },
+    {
+      "id": "S6",
+      "name": "招商合作",
+      "domain_en": "partnership recruitment",
+      "intent": "管理意向合作方、入驻流程与招募活动",
+      "names": [
+        {
+          "id": "S6-A",
+          "name_zh": "招募台",
+          "name_en": "Recruit Desk",
+          "pinyin": "zhao mu tai",
+          "slug": "zhaomutai",
+          "style": "descriptive"
+        },
+        {
+          "id": "S6-B",
+          "name_zh": "入驻通",
+          "name_en": "Move-in",
+          "pinyin": "ru zhu tong",
+          "slug": "ruzhutong",
+          "style": "descriptive"
+        },
+        {
+          "id": "S6-C",
+          "name_zh": "来场",
+          "name_en": "Arrival",
+          "pinyin": "lai chang",
+          "slug": "laichang",
+          "style": "evocative"
+        }
+      ]
+    }
+  ],
+  "total": 18
+}

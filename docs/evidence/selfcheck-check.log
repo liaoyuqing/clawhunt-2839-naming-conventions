@@ -1,0 +1,23 @@
+$ python scripts/selfcheck.py --check
+S1-A   引荐台     Referral Desk    6/6 PASS
+S1-B   对接厅     Match Room       6/6 PASS
+S1-C   联脉      Linkline         6/6 PASS
+S2-A   场次      Sessions         6/6 PASS
+S2-B   会期      Meet Calendar    6/6 PASS
+S2-C   聚场      Gather           6/6 PASS
+S3-A   问库      Askbase          6/6 PASS
+S3-B   经验册     Playbook         6/6 PASS
+S3-C   答册      Q&A Book         6/6 PASS
+S4-A   订场      Bookings         6/6 PASS
+S4-B   房间簿     Room Ledger      6/6 PASS
+S4-C   场务      Ops Desk         6/6 PASS
+S5-A   权益册     Benefits         6/6 PASS
+S5-B   礼遇单     Privileges       6/6 PASS
+S5-C   会员簿     Member Book      6/6 PASS
+S6-A   招募台     Recruit Desk     6/6 PASS
+S6-B   入驻通     Move-in          6/6 PASS
+S6-C   来场      Arrival          6/6 PASS
+
+columns=6 names=18 cells=108 passed=18 failed=0 banned_terms=27
+check: generated docs match data (0 stale files)
+exit_code=0

@@ -1,0 +1,78 @@
+{
+  "version": "test-1.0.0",
+  "note": "negative fixture: one candidate per failed check",
+  "sections": [
+    {
+      "id": "T1",
+      "name": "测试栏目",
+      "domain_en": "fixture",
+      "intent": "negative control",
+      "candidates": [
+        {
+          "id": "T1-BAN",
+          "name_zh": "第一厅",
+          "name_en": "First Hall",
+          "pinyin": "diyiting",
+          "style": "descriptive",
+          "rationale": "fixture"
+        },
+        {
+          "id": "T1-LEN",
+          "name_zh": "超长候选名称示例",
+          "name_en": "Very Long Name",
+          "pinyin": "chao zhang hou xuan ming cheng shi li",
+          "style": "descriptive",
+          "rationale": "fixture"
+        },
+        {
+          "id": "T1-PIN",
+          "name_zh": "盘场",
+          "name_en": "Panchang",
+          "pinyin": "panchang",
+          "style": "descriptive",
+          "rationale": "fixture"
+        },
+        {
+          "id": "T1-HOMO",
+          "name_zh": "维依",
+          "name_en": "Veyi",
+          "pinyin": "weiyi",
+          "style": "evocative",
+          "rationale": "fixture"
+        },
+        {
+          "id": "T1-MARK",
+          "name_zh": "会务通",
+          "name_en": "Ops Link",
+          "pinyin": "huiwutong",
+          "style": "descriptive",
+          "rationale": "fixture"
+        },
+        {
+          "id": "T1-HANDLE",
+          "name_zh": "会员",
+          "name_en": "Membership",
+          "pinyin": "huiyuan",
+          "style": "descriptive",
+          "rationale": "fixture"
+        },
+        {
+          "id": "T1-DUP-A",
+          "name_zh": "问库",
+          "name_en": "Askbase",
+          "pinyin": "wenku",
+          "style": "descriptive",
+          "rationale": "fixture"
+        },
+        {
+          "id": "T1-DUP-B",
+          "name_zh": "问库台",
+          "name_en": "Ask Desk",
+          "pinyin": "wenkutai",
+          "style": "descriptive",
+          "rationale": "fixture"
+        }
+      ]
+    }
+  ]
+}

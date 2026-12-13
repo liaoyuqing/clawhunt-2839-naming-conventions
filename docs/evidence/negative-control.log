@@ -1,0 +1,13 @@
+$ python scripts/check_negatives.py
+negative fixture: names=8 status=FAIL
+T1-BAN      expected=CH-BAN    observed=FAIL  第一厅 → 命中违禁词 第一  [命中 1 条]
+T1-LEN      expected=CH-LEN    observed=FAIL  超长候选名称示例 → 8 字超出 2-6  [不合规]
+T1-PIN      expected=CH-LEN    observed=FAIL  盘场/Panchang → 英文名为拼音转写  [不合规]
+T1-HOMO     expected=CH-HOMO   observed=FAIL  维依 → 拼音 weiyi 命中唯一  [不合规]
+T1-MARK     expected=CH-MARK   observed=FAIL  会务通 → 命中冲突词表  [存在冲突]
+T1-HANDLE   expected=CH-HANDLE observed=FAIL  会员 → slug huiyuan 已占用  [slug 已占用]
+T1-DUP-A    expected=CH-DUP    observed=FAIL  问库 → 与 问库台 子串包含  [有重名]
+T1-DUP-B    expected=CH-DUP    observed=FAIL  问库台 → 与 问库 子串包含  [有重名]
+
+expected_failures=8 caught=8 missed=0
+exit_code=0

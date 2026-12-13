@@ -1,0 +1,15 @@
+$ python -m pytest -v --no-header
+============================= test session starts =============================
+collecting ... collected 8 items
+
+tests/test_selfcheck.py::test_banned_terms_minimum_and_fields PASSED     [ 12%]
+tests/test_selfcheck.py::test_six_sections_three_names_each PASSED       [ 25%]
+tests/test_selfcheck.py::test_every_candidate_passes_six_checks PASSED   [ 37%]
+tests/test_selfcheck.py::test_names_are_unique_and_have_english PASSED   [ 50%]
+tests/test_selfcheck.py::test_generated_files_are_current PASSED         [ 62%]
+tests/test_selfcheck.py::test_check_mode_exits_zero PASSED               [ 75%]
+tests/test_selfcheck.py::test_negative_fixture_fails_each_check PASSED   [ 87%]
+tests/test_selfcheck.py::test_docs_citing_counts PASSED                  [100%]
+
+============================== 8 passed in 0.26s ==============================
+exit_code=0

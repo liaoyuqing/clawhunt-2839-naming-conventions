@@ -1,0 +1,306 @@
+{
+  "version": "2.0.0",
+  "note": "违禁词表：中文 27 条、四类；每条含类别、原因、命中示例与改写建议。表内均为通用广告合规表述与行业通用词，不含任何真实机构名称。",
+  "categories": {
+    "hyperbolic": "夸大词",
+    "absolute": "绝对化",
+    "financial_guarantee": "金融担保",
+    "generic": "易歧义与通用词"
+  },
+  "match_rule": "中文按子串匹配（不区分大小写）；英文按小写子串匹配。命中任一条即不合格。",
+  "terms": [
+    {
+      "id": "BT-01",
+      "term": "第一",
+      "category": "hyperbolic",
+      "reason": "名次绝对化，无法自证，属广告合规高风险表述",
+      "example": "行业第一的资源网络",
+      "fix": "按产业标签收敛到 5 家候选",
+      "lang": "zh"
+    },
+    {
+      "id": "BT-02",
+      "term": "顶级",
+      "category": "hyperbolic",
+      "reason": "等级夸大，无可核验依据",
+      "example": "顶级会员圈层",
+      "fix": "年营收 1 亿元以上的会员企业",
+      "lang": "zh"
+    },
+    {
+      "id": "BT-03",
+      "term": "唯一",
+      "category": "hyperbolic",
+      "reason": "排他性表述，需可举证",
+      "example": "唯一的官方通道",
+      "fix": "由平台运营方直接对接的通道",
+      "lang": "zh"
+    },
+    {
+      "id": "BT-04",
+      "term": "领先",
+      "category": "hyperbolic",
+      "reason": "比较性夸大，口径不明",
+      "example": "行业领先的对接效率",
+      "fix": "平均 3 周内安排首次面谈",
+      "lang": "zh"
+    },
+    {
+      "id": "BT-05",
+      "term": "最强",
+      "category": "hyperbolic",
+      "reason": "最高级比较，无法举证",
+      "example": "最强的资源网络",
+      "fix": "覆盖 6 个产业的资源池",
+      "lang": "zh"
+    },
+    {
+      "id": "BT-06",
+      "term": "首个",
+      "category": "hyperbolic",
+      "reason": "时间性名次宣称，需第三方佐证",
+      "example": "首个会员空间平台",
+      "fix": "平台自 2026 年起运营的会员空间",
+      "lang": "zh"
+    },
+    {
+      "id": "BT-07",
+      "term": "独家",
+      "category": "hyperbolic",
+      "reason": "排他授权暗示，易与资质宣称混淆",
+      "example": "独家资源渠道",
+      "fix": "签约合作的 12 家渠道",
+      "lang": "zh"
+    },
+    {
+      "id": "BT-08",
+      "term": "极致",
+      "category": "hyperbolic",
+      "reason": "程度极限化，无法度量",
+      "example": "极致的服务体验",
+      "fix": "4 小时内响应的服务承诺",
+      "lang": "zh"
+    },
+    {
+      "id": "BT-09",
+      "term": "100%",
+      "category": "absolute",
+      "reason": "全量承诺，结果不可控",
+      "example": "100% 撮合成功",
+      "fix": "按季度公布撮合采纳率",
+      "lang": "zh"
+    },
+    {
+      "id": "BT-10",
+      "term": "永久",
+      "category": "absolute",
+      "reason": "时限不可承诺",
+      "example": "永久会员资格",
+      "fix": "按合同期续约的会员资格",
+      "lang": "zh"
+    },
+    {
+      "id": "BT-11",
+      "term": "彻底",
+      "category": "absolute",
+      "reason": "结果彻底性承诺",
+      "example": "彻底解决获客难题",
+      "fix": "按季度复盘获客渠道",
+      "lang": "zh"
+    },
+    {
+      "id": "BT-12",
+      "term": "绝对",
+      "category": "absolute",
+      "reason": "绝对化用语，无边界",
+      "example": "绝对保密的资料",
+      "fix": "按保密协议管理的资料",
+      "lang": "zh"
+    },
+    {
+      "id": "BT-13",
+      "term": "保证",
+      "category": "absolute",
+      "reason": "结果保证，构成履约风险",
+      "example": "保证一个月内成交",
+      "fix": "平均 3 周内安排首次面谈",
+      "lang": "zh"
+    },
+    {
+      "id": "BT-14",
+      "term": "零风险",
+      "category": "absolute",
+      "reason": "风险消除承诺，误导性",
+      "example": "零风险的合作机会",
+      "fix": "按尽调清单披露合作风险",
+      "lang": "zh"
+    },
+    {
+      "id": "BT-15",
+      "term": "全覆盖",
+      "category": "absolute",
+      "reason": "范围全量承诺",
+      "example": "全覆盖的产业资源",
+      "fix": "覆盖 6 个产业的资源池",
+      "lang": "zh"
+    },
+    {
+      "id": "BT-16",
+      "term": "保本",
+      "category": "financial_guarantee",
+      "reason": "本金保证，非持牌机构不得承诺",
+      "example": "保本的合作投入",
+      "fix": "按项目预算分阶段投入",
+      "lang": "zh"
+    },
+    {
+      "id": "BT-17",
+      "term": "稳赚",
+      "category": "financial_guarantee",
+      "reason": "收益承诺，属金融保证类禁用表述",
+      "example": "稳赚不赔的合作",
+      "fix": "按季度给出引荐次数与对账",
+      "lang": "zh"
+    },
+    {
+      "id": "BT-18",
+      "term": "兜底",
+      "category": "financial_guarantee",
+      "reason": "兜底承诺，责任边界不清",
+      "example": "平台兜底成交",
+      "fix": "平台提供撮合与过程记录",
+      "lang": "zh"
+    },
+    {
+      "id": "BT-19",
+      "term": "担保",
+      "category": "financial_guarantee",
+      "reason": "担保暗示，需持牌资质",
+      "example": "平台担保收益",
+      "fix": "平台不参与交易资金结算",
+      "lang": "zh"
+    },
+    {
+      "id": "BT-20",
+      "term": "收益",
+      "category": "financial_guarantee",
+      "reason": "收益暗示，会员费与投资回报无关",
+      "example": "稳定收益的会员权益",
+      "fix": "权益清单与使用次数",
+      "lang": "zh"
+    },
+    {
+      "id": "BT-21",
+      "term": "回报率",
+      "category": "financial_guarantee",
+      "reason": "回报率承诺，属金融表述",
+      "example": "年化回报率 8%",
+      "fix": "按季度公布权益使用率",
+      "lang": "zh"
+    },
+    {
+      "id": "BT-22",
+      "term": "平台",
+      "category": "generic",
+      "reason": "行业通用词，显著性弱，与多类产品重名",
+      "example": "会员平台",
+      "fix": "会员空间 · 资源对接",
+      "lang": "zh"
+    },
+    {
+      "id": "BT-23",
+      "term": "中心",
+      "category": "generic",
+      "reason": "通用词，无法定位具体功能",
+      "example": "对接中心",
+      "fix": "资源对接",
+      "lang": "zh"
+    },
+    {
+      "id": "BT-24",
+      "term": "生态",
+      "category": "generic",
+      "reason": "通用词，语义空泛",
+      "example": "会员生态",
+      "fix": "会员权益",
+      "lang": "zh"
+    },
+    {
+      "id": "BT-25",
+      "term": "云",
+      "category": "generic",
+      "reason": "通用词，且与大量云服务名称重名",
+      "example": "资源云",
+      "fix": "资源库",
+      "lang": "zh"
+    },
+    {
+      "id": "BT-26",
+      "term": "之家",
+      "category": "generic",
+      "reason": "通用词，商标显著性弱",
+      "example": "会员之家",
+      "fix": "会员权益册",
+      "lang": "zh"
+    },
+    {
+      "id": "BT-27",
+      "term": "学院",
+      "category": "generic",
+      "reason": "通用词，且易与培训资质混淆",
+      "example": "会员学院",
+      "fix": "经验分享会",
+      "lang": "zh"
+    }
+  ],
+  "en_terms": [
+    {
+      "id": "BT-EN-01",
+      "term": "best",
+      "category": "hyperbolic",
+      "lang": "en"
+    },
+    {
+      "id": "BT-EN-02",
+      "term": "no.1",
+      "category": "hyperbolic",
+      "lang": "en"
+    },
+    {
+      "id": "BT-EN-03",
+      "term": "#1",
+      "category": "hyperbolic",
+      "lang": "en"
+    },
+    {
+      "id": "BT-EN-04",
+      "term": "guarantee",
+      "category": "financial_guarantee",
+      "lang": "en"
+    },
+    {
+      "id": "BT-EN-05",
+      "term": "risk-free",
+      "category": "financial_guarantee",
+      "lang": "en"
+    },
+    {
+      "id": "BT-EN-06",
+      "term": "forever",
+      "category": "absolute",
+      "lang": "en"
+    },
+    {
+      "id": "BT-EN-07",
+      "term": "ultimate",
+      "category": "hyperbolic",
+      "lang": "en"
+    },
+    {
+      "id": "BT-EN-08",
+      "term": "safest",
+      "category": "hyperbolic",
+      "lang": "en"
+    }
+  ]
+}

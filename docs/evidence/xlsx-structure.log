@@ -1,0 +1,6 @@
+$ python scripts/check_xlsx.py
+file=selfcheck.xlsx size=3593
+parts=[Content_Types].xml,_rels/.rels,xl/_rels/workbook.xml.rels,xl/workbook.xml,xl/worksheets/sheet1.xml
+rows=19 columns=10 header_ok=True empty_cells=0
+result=PASS
+exit_code=0

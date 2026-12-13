@@ -1,0 +1,25 @@
+AC1.banned_total           expected=27           actual=27           PASS >= 15 required
+AC1.categories             expected=4            actual=4            PASS 
+AC1.fields_filled_4_of_4   expected=27           actual=27           PASS 
+AC1.en_terms_extra         expected=8            actual=8            PASS 
+AC2.columns                expected=6            actual=6            PASS 
+AC2.names_per_column       expected=3,3,3,3,3,3  actual=3,3,3,3,3,3  PASS 
+AC2.names_total            expected=18           actual=18           PASS 
+AC3.selfcheck_rows         expected=18           actual=18           PASS 
+AC3.cells                  expected=108          actual=108          PASS 
+AC3.empty_cells            expected=0            actual=0            PASS 
+AC3.names_passed           expected=18           actual=18           PASS 
+rule.char_len_in_2_6       expected=True         actual=True         PASS min=2 max=3
+rule.en_words_max_2        expected=True         actual=True         PASS 
+rule.banned_hits           expected=0            actual=0            PASS 
+rule.dup_names             expected=0            actual=0            PASS 
+file.02-banned-terms.md    expected=present      actual=present      PASS 
+file.banned-words.csv      expected=present      actual=present      PASS 
+file.03-candidates.md      expected=present      actual=present      PASS 
+file.names.json            expected=present      actual=present      PASS 
+file.04-selfcheck.md       expected=present      actual=present      PASS 
+file.selfcheck.csv         expected=present      actual=present      PASS 
+file.selfcheck.xlsx        expected=present      actual=present      PASS 
+file.selfcheck.json        expected=present      actual=present      PASS 
+
+assertions=23 failed=0 result=PASS

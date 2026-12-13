@@ -1,0 +1,198 @@
+{
+  "version": "2.0.0",
+  "note": "6 个样例栏目 × 每个 3 个候选名；全部为虚构名称，字数与非重名由 scripts/selfcheck.py 机器校验。style 仅作说明：一级导航以描述型为主，意象型必须能一句话说清所指。",
+  "sections": [
+    {
+      "id": "S1",
+      "name": "资源对接",
+      "domain_en": "resource matching",
+      "intent": "把会员需求与供给侧资源匹配，并路由到跟进人",
+      "candidates": [
+        {
+          "id": "S1-A",
+          "name_zh": "引荐台",
+          "name_en": "Referral Desk",
+          "pinyin": "yin jian tai",
+          "style": "descriptive",
+          "rationale": "引荐直述撮合动作，台表示工作台面，读字即可推断用途。"
+        },
+        {
+          "id": "S1-B",
+          "name_zh": "对接厅",
+          "name_en": "Match Room",
+          "pinyin": "dui jie ting",
+          "style": "descriptive",
+          "rationale": "厅对应线下与线上会面的场所属性，与撮合场景一致。"
+        },
+        {
+          "id": "S1-C",
+          "name_zh": "联脉",
+          "name_en": "Linkline",
+          "pinyin": "lian mai",
+          "style": "evocative",
+          "rationale": "两字短名，联动与脉络的合成，需要一句副标题说清所指。"
+        }
+      ]
+    },
+    {
+      "id": "S2",
+      "name": "活动日历",
+      "domain_en": "event calendar",
+      "intent": "聚合沙龙、走访与课程安排，供会员报名",
+      "candidates": [
+        {
+          "id": "S2-A",
+          "name_zh": "场次",
+          "name_en": "Sessions",
+          "pinyin": "chang ci",
+          "style": "descriptive",
+          "rationale": "场次直述单场活动的计数单位，与报名记录一一对应。"
+        },
+        {
+          "id": "S2-B",
+          "name_zh": "会期",
+          "name_en": "Meet Calendar",
+          "pinyin": "hui qi",
+          "style": "descriptive",
+          "rationale": "会期强调时间跨度，与日历视图的区间展示一致。"
+        },
+        {
+          "id": "S2-C",
+          "name_zh": "聚场",
+          "name_en": "Gather",
+          "pinyin": "ju chang",
+          "style": "evocative",
+          "rationale": "聚与场组合，强调聚集属性，需副标题说明指活动日历。"
+        }
+      ]
+    },
+    {
+      "id": "S3",
+      "name": "知识库",
+      "domain_en": "knowledge base",
+      "intent": "沉淀流程文档、模板与操作规范，供一线复用",
+      "candidates": [
+        {
+          "id": "S3-A",
+          "name_zh": "问库",
+          "name_en": "Askbase",
+          "pinyin": "wen ku",
+          "style": "evocative",
+          "rationale": "问与库组合，指向可检索的问答沉淀，两字便于图标展示。"
+        },
+        {
+          "id": "S3-B",
+          "name_zh": "经验册",
+          "name_en": "Playbook",
+          "pinyin": "jing yan ce",
+          "style": "descriptive",
+          "rationale": "册对应可翻页的经验合集，与文档结构一致。"
+        },
+        {
+          "id": "S3-C",
+          "name_zh": "答册",
+          "name_en": "Q&A Book",
+          "pinyin": "da ce",
+          "style": "descriptive",
+          "rationale": "答册与问库呼应，明确内容形态是成套问答。"
+        }
+      ]
+    },
+    {
+      "id": "S4",
+      "name": "空间服务",
+      "domain_en": "space services",
+      "intent": "承载场地预订、房间使用与现场服务",
+      "candidates": [
+        {
+          "id": "S4-A",
+          "name_zh": "订场",
+          "name_en": "Bookings",
+          "pinyin": "ding chang",
+          "style": "descriptive",
+          "rationale": "订场直述动作，与预订表单字段一一对应。"
+        },
+        {
+          "id": "S4-B",
+          "name_zh": "房间簿",
+          "name_en": "Room Ledger",
+          "pinyin": "fang jian bu",
+          "style": "descriptive",
+          "rationale": "簿对应逐条可核对的房间使用记录。"
+        },
+        {
+          "id": "S4-C",
+          "name_zh": "场务",
+          "name_en": "Ops Desk",
+          "pinyin": "chang wu",
+          "style": "descriptive",
+          "rationale": "场务指向现场服务人员的作业台面。"
+        }
+      ]
+    },
+    {
+      "id": "S5",
+      "name": "会员权益",
+      "domain_en": "member benefits",
+      "intent": "展示会员可用的权益、礼遇与使用记录",
+      "candidates": [
+        {
+          "id": "S5-A",
+          "name_zh": "权益册",
+          "name_en": "Benefits",
+          "pinyin": "quan yi ce",
+          "style": "descriptive",
+          "rationale": "册表示可逐条查看的权益清单，与权益条目结构一致。"
+        },
+        {
+          "id": "S5-B",
+          "name_zh": "礼遇单",
+          "name_en": "Privileges",
+          "pinyin": "li yu dan",
+          "style": "descriptive",
+          "rationale": "单强调可核销的礼遇凭据，与核销流程对应。"
+        },
+        {
+          "id": "S5-C",
+          "name_zh": "会员簿",
+          "name_en": "Member Book",
+          "pinyin": "hui yuan bu",
+          "style": "descriptive",
+          "rationale": "簿强调会员名册与身份信息，与档案字段一致。"
+        }
+      ]
+    },
+    {
+      "id": "S6",
+      "name": "招商合作",
+      "domain_en": "partnership recruitment",
+      "intent": "管理意向合作方、入驻流程与招募活动",
+      "candidates": [
+        {
+          "id": "S6-A",
+          "name_zh": "招募台",
+          "name_en": "Recruit Desk",
+          "pinyin": "zhao mu tai",
+          "style": "descriptive",
+          "rationale": "招募台对应招募活动的操作台，与入驻漏斗对应。"
+        },
+        {
+          "id": "S6-B",
+          "name_zh": "入驻通",
+          "name_en": "Move-in",
+          "pinyin": "ru zhu tong",
+          "style": "descriptive",
+          "rationale": "入驻通表示入驻流程的办理入口，通表示通道。"
+        },
+        {
+          "id": "S6-C",
+          "name_zh": "来场",
+          "name_en": "Arrival",
+          "pinyin": "lai chang",
+          "style": "evocative",
+          "rationale": "两字短名，指向到访与入驻，需副标题说明指招商合作。"
+        }
+      ]
+    }
+  ]
+}

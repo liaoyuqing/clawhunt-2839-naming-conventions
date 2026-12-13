@@ -1,0 +1,147 @@
+{
+  "version": "2.0.1",
+  "note": "商标与重名初检用的冲突词样例表（28 条，全部虚构；已逐条确认不含任一候选名的子串）。真实项目需替换为官方检索结果与内部已占用名册。",
+  "match_rule": "候选名与冲突词互为子串或完全相等即判为冲突（双向包含）。",
+  "terms": [
+    {
+      "id": "CT-01",
+      "term": "引荐通",
+      "kind": "competitor"
+    },
+    {
+      "id": "CT-02",
+      "term": "对接通",
+      "kind": "competitor"
+    },
+    {
+      "id": "CT-03",
+      "term": "脉联通",
+      "kind": "competitor"
+    },
+    {
+      "id": "CT-04",
+      "term": "场宝",
+      "kind": "competitor"
+    },
+    {
+      "id": "CT-05",
+      "term": "期会通",
+      "kind": "competitor"
+    },
+    {
+      "id": "CT-06",
+      "term": "聚点",
+      "kind": "competitor"
+    },
+    {
+      "id": "CT-07",
+      "term": "问答通",
+      "kind": "competitor"
+    },
+    {
+      "id": "CT-08",
+      "term": "经验宝",
+      "kind": "competitor"
+    },
+    {
+      "id": "CT-09",
+      "term": "答题通",
+      "kind": "competitor"
+    },
+    {
+      "id": "CT-10",
+      "term": "场地宝",
+      "kind": "competitor"
+    },
+    {
+      "id": "CT-11",
+      "term": "房间通",
+      "kind": "competitor"
+    },
+    {
+      "id": "CT-12",
+      "term": "现场通",
+      "kind": "competitor"
+    },
+    {
+      "id": "CT-13",
+      "term": "权益通",
+      "kind": "competitor"
+    },
+    {
+      "id": "CT-14",
+      "term": "礼遇宝",
+      "kind": "competitor"
+    },
+    {
+      "id": "CT-15",
+      "term": "会员通",
+      "kind": "competitor"
+    },
+    {
+      "id": "CT-16",
+      "term": "招募宝",
+      "kind": "competitor"
+    },
+    {
+      "id": "CT-17",
+      "term": "入驻宝",
+      "kind": "competitor"
+    },
+    {
+      "id": "CT-18",
+      "term": "到场通",
+      "kind": "competitor"
+    },
+    {
+      "id": "CT-19",
+      "term": "引荐邦",
+      "kind": "competitor"
+    },
+    {
+      "id": "CT-20",
+      "term": "对接邦",
+      "kind": "competitor"
+    },
+    {
+      "id": "CT-21",
+      "term": "知识邦",
+      "kind": "competitor"
+    },
+    {
+      "id": "CT-22",
+      "term": "空间邦",
+      "kind": "competitor"
+    },
+    {
+      "id": "CT-23",
+      "term": "权益邦",
+      "kind": "competitor"
+    },
+    {
+      "id": "CT-24",
+      "term": "招商邦",
+      "kind": "competitor"
+    },
+    {
+      "id": "CT-25",
+      "term": "会务通",
+      "kind": "competitor"
+    },
+    {
+      "id": "CT-26",
+      "term": "服务台",
+      "kind": "competitor"
+    },
+    {
+      "id": "CT-27",
+      "term": "活动通",
+      "kind": "competitor"
+    },
+    {
+      "id": "CT-28",
+      "term": "会员宝",
+      "kind": "competitor"
+    }
+  ]
+}

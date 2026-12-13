@@ -1,0 +1,2128 @@
+{
+  "rules_version": "2.0.0",
+  "summary": {
+    "rules_version": "2.0.0",
+    "banned_terms": 27,
+    "banned_terms_en": 8,
+    "categories": 4,
+    "columns": 6,
+    "names": 18,
+    "names_per_column": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "checks_per_name": 6,
+    "cells": 108,
+    "names_passed": 18,
+    "names_failed": 0,
+    "status": "PASS"
+  },
+  "columns": [
+    {
+      "id": "S1",
+      "name": "资源对接",
+      "domain_en": "resource matching",
+      "intent": "把会员需求与供给侧资源匹配，并路由到跟进人",
+      "candidates": [
+        {
+          "id": "S1-A",
+          "section_id": "S1",
+          "section_name": "资源对接",
+          "name_zh": "引荐台",
+          "name_en": "Referral Desk",
+          "pinyin": "yin jian tai",
+          "slug": "yinjiantai",
+          "style": "descriptive",
+          "rationale": "引荐直述撮合动作，台表示工作台面，读字即可推断用途。",
+          "checks": [
+            {
+              "code": "CH-LEN",
+              "label": "字数与中英对应",
+              "status": "PASS",
+              "conclusion": "合规",
+              "basis": "中文 3 字，英文 2 词 13 字符，非拼音转写"
+            },
+            {
+              "code": "CH-BAN",
+              "label": "违禁词命中",
+              "status": "PASS",
+              "conclusion": "0 命中",
+              "basis": "逐条比对 35 条禁用词（中文 27 + 英文 8），未命中"
+            },
+            {
+              "code": "CH-HOMO",
+              "label": "谐音歧义",
+              "status": "PASS",
+              "conclusion": "无",
+              "basis": "读音与现有栏目及常见负面词不构成谐音，拼音 yinjiantai 唯一"
+            },
+            {
+              "code": "CH-MARK",
+              "label": "商标初查",
+              "status": "PASS",
+              "conclusion": "初查未见同名",
+              "basis": "规则化冲突词表 28 条双向比对未命中；正式注册前仍需官方检索"
+            },
+            {
+              "code": "CH-HANDLE",
+              "label": "域名与账号初查",
+              "status": "PASS",
+              "conclusion": "slug 可用",
+              "basis": "yinjiantai（10 字符）未在占用样例清单"
+            },
+            {
+              "code": "CH-DUP",
+              "label": "与现有栏目重名",
+              "status": "PASS",
+              "conclusion": "无",
+              "basis": "与 6 个栏目名及另外 17 个候选逐一比对，无重名与子串包含"
+            }
+          ],
+          "failed": [],
+          "verdict": "PASS"
+        },
+        {
+          "id": "S1-B",
+          "section_id": "S1",
+          "section_name": "资源对接",
+          "name_zh": "对接厅",
+          "name_en": "Match Room",
+          "pinyin": "dui jie ting",
+          "slug": "duijieting",
+          "style": "descriptive",
+          "rationale": "厅对应线下与线上会面的场所属性，与撮合场景一致。",
+          "checks": [
+            {
+              "code": "CH-LEN",
+              "label": "字数与中英对应",
+              "status": "PASS",
+              "conclusion": "合规",
+              "basis": "中文 3 字，英文 2 词 10 字符，非拼音转写"
+            },
+            {
+              "code": "CH-BAN",
+              "label": "违禁词命中",
+              "status": "PASS",
+              "conclusion": "0 命中",
+              "basis": "逐条比对 35 条禁用词（中文 27 + 英文 8），未命中"
+            },
+            {
+              "code": "CH-HOMO",
+              "label": "谐音歧义",
+              "status": "PASS",
+              "conclusion": "无",
+              "basis": "读音与现有栏目及常见负面词不构成谐音，拼音 duijieting 唯一"
+            },
+            {
+              "code": "CH-MARK",
+              "label": "商标初查",
+              "status": "PASS",
+              "conclusion": "初查未见同名",
+              "basis": "规则化冲突词表 28 条双向比对未命中；正式注册前仍需官方检索"
+            },
+            {
+              "code": "CH-HANDLE",
+              "label": "域名与账号初查",
+              "status": "PASS",
+              "conclusion": "slug 可用",
+              "basis": "duijieting（10 字符）未在占用样例清单"
+            },
+            {
+              "code": "CH-DUP",
+              "label": "与现有栏目重名",
+              "status": "PASS",
+              "conclusion": "无",
+              "basis": "与 6 个栏目名及另外 17 个候选逐一比对，无重名与子串包含"
+            }
+          ],
+          "failed": [],
+          "verdict": "PASS"
+        },
+        {
+          "id": "S1-C",
+          "section_id": "S1",
+          "section_name": "资源对接",
+          "name_zh": "联脉",
+          "name_en": "Linkline",
+          "pinyin": "lian mai",
+          "slug": "lianmai",
+          "style": "evocative",
+          "rationale": "两字短名，联动与脉络的合成，需要一句副标题说清所指。",
+          "checks": [
+            {
+              "code": "CH-LEN",
+              "label": "字数与中英对应",
+              "status": "PASS",
+              "conclusion": "合规",
+              "basis": "中文 2 字，英文 1 词 8 字符，非拼音转写"
+            },
+            {
+              "code": "CH-BAN",
+              "label": "违禁词命中",
+              "status": "PASS",
+              "conclusion": "0 命中",
+              "basis": "逐条比对 35 条禁用词（中文 27 + 英文 8），未命中"
+            },
+            {
+              "code": "CH-HOMO",
+              "label": "谐音歧义",
+              "status": "PASS",
+              "conclusion": "无",
+              "basis": "读音与现有栏目及常见负面词不构成谐音，拼音 lianmai 唯一"
+            },
+            {
+              "code": "CH-MARK",
+              "label": "商标初查",
+              "status": "PASS",
+              "conclusion": "初查未见同名",
+              "basis": "规则化冲突词表 28 条双向比对未命中；正式注册前仍需官方检索"
+            },
+            {
+              "code": "CH-HANDLE",
+              "label": "域名与账号初查",
+              "status": "PASS",
+              "conclusion": "slug 可用",
+              "basis": "lianmai（7 字符）未在占用样例清单"
+            },
+            {
+              "code": "CH-DUP",
+              "label": "与现有栏目重名",
+              "status": "PASS",
+              "conclusion": "无",
+              "basis": "与 6 个栏目名及另外 17 个候选逐一比对，无重名与子串包含"
+            }
+          ],
+          "failed": [],
+          "verdict": "PASS"
+        }
+      ]
+    },
+    {
+      "id": "S2",
+      "name": "活动日历",
+      "domain_en": "event calendar",
+      "intent": "聚合沙龙、走访与课程安排，供会员报名",
+      "candidates": [
+        {
+          "id": "S2-A",
+          "section_id": "S2",
+          "section_name": "活动日历",
+          "name_zh": "场次",
+          "name_en": "Sessions",
+          "pinyin": "chang ci",
+          "slug": "changci",
+          "style": "descriptive",
+          "rationale": "场次直述单场活动的计数单位，与报名记录一一对应。",
+          "checks": [
+            {
+              "code": "CH-LEN",
+              "label": "字数与中英对应",
+              "status": "PASS",
+              "conclusion": "合规",
+              "basis": "中文 2 字，英文 1 词 8 字符，非拼音转写"
+            },
+            {
+              "code": "CH-BAN",
+              "label": "违禁词命中",
+              "status": "PASS",
+              "conclusion": "0 命中",
+              "basis": "逐条比对 35 条禁用词（中文 27 + 英文 8），未命中"
+            },
+            {
+              "code": "CH-HOMO",
+              "label": "谐音歧义",
+              "status": "PASS",
+              "conclusion": "无",
+              "basis": "读音与现有栏目及常见负面词不构成谐音，拼音 changci 唯一"
+            },
+            {
+              "code": "CH-MARK",
+              "label": "商标初查",
+              "status": "PASS",
+              "conclusion": "初查未见同名",
+              "basis": "规则化冲突词表 28 条双向比对未命中；正式注册前仍需官方检索"
+            },
+            {
+              "code": "CH-HANDLE",
+              "label": "域名与账号初查",
+              "status": "PASS",
+              "conclusion": "slug 可用",
+              "basis": "changci（7 字符）未在占用样例清单"
+            },
+            {
+              "code": "CH-DUP",
+              "label": "与现有栏目重名",
+              "status": "PASS",
+              "conclusion": "无",
+              "basis": "与 6 个栏目名及另外 17 个候选逐一比对，无重名与子串包含"
+            }
+          ],
+          "failed": [],
+          "verdict": "PASS"
+        },
+        {
+          "id": "S2-B",
+          "section_id": "S2",
+          "section_name": "活动日历",
+          "name_zh": "会期",
+          "name_en": "Meet Calendar",
+          "pinyin": "hui qi",
+          "slug": "huiqi",
+          "style": "descriptive",
+          "rationale": "会期强调时间跨度，与日历视图的区间展示一致。",
+          "checks": [
+            {
+              "code": "CH-LEN",
+              "label": "字数与中英对应",
+              "status": "PASS",
+              "conclusion": "合规",
+              "basis": "中文 2 字，英文 2 词 13 字符，非拼音转写"
+            },
+            {
+              "code": "CH-BAN",
+              "label": "违禁词命中",
+              "status": "PASS",
+              "conclusion": "0 命中",
+              "basis": "逐条比对 35 条禁用词（中文 27 + 英文 8），未命中"
+            },
+            {
+              "code": "CH-HOMO",
+              "label": "谐音歧义",
+              "status": "PASS",
+              "conclusion": "无",
+              "basis": "读音与现有栏目及常见负面词不构成谐音，拼音 huiqi 唯一"
+            },
+            {
+              "code": "CH-MARK",
+              "label": "商标初查",
+              "status": "PASS",
+              "conclusion": "初查未见同名",
+              "basis": "规则化冲突词表 28 条双向比对未命中；正式注册前仍需官方检索"
+            },
+            {
+              "code": "CH-HANDLE",
+              "label": "域名与账号初查",
+              "status": "PASS",
+              "conclusion": "slug 可用",
+              "basis": "huiqi（5 字符）未在占用样例清单"
+            },
+            {
+              "code": "CH-DUP",
+              "label": "与现有栏目重名",
+              "status": "PASS",
+              "conclusion": "无",
+              "basis": "与 6 个栏目名及另外 17 个候选逐一比对，无重名与子串包含"
+            }
+          ],
+          "failed": [],
+          "verdict": "PASS"
+        },
+        {
+          "id": "S2-C",
+          "section_id": "S2",
+          "section_name": "活动日历",
+          "name_zh": "聚场",
+          "name_en": "Gather",
+          "pinyin": "ju chang",
+          "slug": "juchang",
+          "style": "evocative",
+          "rationale": "聚与场组合，强调聚集属性，需副标题说明指活动日历。",
+          "checks": [
+            {
+              "code": "CH-LEN",
+              "label": "字数与中英对应",
+              "status": "PASS",
+              "conclusion": "合规",
+              "basis": "中文 2 字，英文 1 词 6 字符，非拼音转写"
+            },
+            {
+              "code": "CH-BAN",
+              "label": "违禁词命中",
+              "status": "PASS",
+              "conclusion": "0 命中",
+              "basis": "逐条比对 35 条禁用词（中文 27 + 英文 8），未命中"
+            },
+            {
+              "code": "CH-HOMO",
+              "label": "谐音歧义",
+              "status": "PASS",
+              "conclusion": "无",
+              "basis": "读音与现有栏目及常见负面词不构成谐音，拼音 juchang 唯一"
+            },
+            {
+              "code": "CH-MARK",
+              "label": "商标初查",
+              "status": "PASS",
+              "conclusion": "初查未见同名",
+              "basis": "规则化冲突词表 28 条双向比对未命中；正式注册前仍需官方检索"
+            },
+            {
+              "code": "CH-HANDLE",
+              "label": "域名与账号初查",
+              "status": "PASS",
+              "conclusion": "slug 可用",
+              "basis": "juchang（7 字符）未在占用样例清单"
+            },
+            {
+              "code": "CH-DUP",
+              "label": "与现有栏目重名",
+              "status": "PASS",
+              "conclusion": "无",
+              "basis": "与 6 个栏目名及另外 17 个候选逐一比对，无重名与子串包含"
+            }
+          ],
+          "failed": [],
+          "verdict": "PASS"
+        }
+      ]
+    },
+    {
+      "id": "S3",
+      "name": "知识库",
+      "domain_en": "knowledge base",
+      "intent": "沉淀流程文档、模板与操作规范，供一线复用",
+      "candidates": [
+        {
+          "id": "S3-A",
+          "section_id": "S3",
+          "section_name": "知识库",
+          "name_zh": "问库",
+          "name_en": "Askbase",
+          "pinyin": "wen ku",
+          "slug": "wenku",
+          "style": "evocative",
+          "rationale": "问与库组合，指向可检索的问答沉淀，两字便于图标展示。",
+          "checks": [
+            {
+              "code": "CH-LEN",
+              "label": "字数与中英对应",
+              "status": "PASS",
+              "conclusion": "合规",
+              "basis": "中文 2 字，英文 1 词 7 字符，非拼音转写"
+            },
+            {
+              "code": "CH-BAN",
+              "label": "违禁词命中",
+              "status": "PASS",
+              "conclusion": "0 命中",
+              "basis": "逐条比对 35 条禁用词（中文 27 + 英文 8），未命中"
+            },
+            {
+              "code": "CH-HOMO",
+              "label": "谐音歧义",
+              "status": "PASS",
+              "conclusion": "无",
+              "basis": "读音与现有栏目及常见负面词不构成谐音，拼音 wenku 唯一"
+            },
+            {
+              "code": "CH-MARK",
+              "label": "商标初查",
+              "status": "PASS",
+              "conclusion": "初查未见同名",
+              "basis": "规则化冲突词表 28 条双向比对未命中；正式注册前仍需官方检索"
+            },
+            {
+              "code": "CH-HANDLE",
+              "label": "域名与账号初查",
+              "status": "PASS",
+              "conclusion": "slug 可用",
+              "basis": "wenku（5 字符）未在占用样例清单"
+            },
+            {
+              "code": "CH-DUP",
+              "label": "与现有栏目重名",
+              "status": "PASS",
+              "conclusion": "无",
+              "basis": "与 6 个栏目名及另外 17 个候选逐一比对，无重名与子串包含"
+            }
+          ],
+          "failed": [],
+          "verdict": "PASS"
+        },
+        {
+          "id": "S3-B",
+          "section_id": "S3",
+          "section_name": "知识库",
+          "name_zh": "经验册",
+          "name_en": "Playbook",
+          "pinyin": "jing yan ce",
+          "slug": "jingyance",
+          "style": "descriptive",
+          "rationale": "册对应可翻页的经验合集，与文档结构一致。",
+          "checks": [
+            {
+              "code": "CH-LEN",
+              "label": "字数与中英对应",
+              "status": "PASS",
+              "conclusion": "合规",
+              "basis": "中文 3 字，英文 1 词 8 字符，非拼音转写"
+            },
+            {
+              "code": "CH-BAN",
+              "label": "违禁词命中",
+              "status": "PASS",
+              "conclusion": "0 命中",
+              "basis": "逐条比对 35 条禁用词（中文 27 + 英文 8），未命中"
+            },
+            {
+              "code": "CH-HOMO",
+              "label": "谐音歧义",
+              "status": "PASS",
+              "conclusion": "无",
+              "basis": "读音与现有栏目及常见负面词不构成谐音，拼音 jingyance 唯一"
+            },
+            {
+              "code": "CH-MARK",
+              "label": "商标初查",
+              "status": "PASS",
+              "conclusion": "初查未见同名",
+              "basis": "规则化冲突词表 28 条双向比对未命中；正式注册前仍需官方检索"
+            },
+            {
+              "code": "CH-HANDLE",
+              "label": "域名与账号初查",
+              "status": "PASS",
+              "conclusion": "slug 可用",
+              "basis": "jingyance（9 字符）未在占用样例清单"
+            },
+            {
+              "code": "CH-DUP",
+              "label": "与现有栏目重名",
+              "status": "PASS",
+              "conclusion": "无",
+              "basis": "与 6 个栏目名及另外 17 个候选逐一比对，无重名与子串包含"
+            }
+          ],
+          "failed": [],
+          "verdict": "PASS"
+        },
+        {
+          "id": "S3-C",
+          "section_id": "S3",
+          "section_name": "知识库",
+          "name_zh": "答册",
+          "name_en": "Q&A Book",
+          "pinyin": "da ce",
+          "slug": "dace",
+          "style": "descriptive",
+          "rationale": "答册与问库呼应，明确内容形态是成套问答。",
+          "checks": [
+            {
+              "code": "CH-LEN",
+              "label": "字数与中英对应",
+              "status": "PASS",
+              "conclusion": "合规",
+              "basis": "中文 2 字，英文 2 词 8 字符，非拼音转写"
+            },
+            {
+              "code": "CH-BAN",
+              "label": "违禁词命中",
+              "status": "PASS",
+              "conclusion": "0 命中",
+              "basis": "逐条比对 35 条禁用词（中文 27 + 英文 8），未命中"
+            },
+            {
+              "code": "CH-HOMO",
+              "label": "谐音歧义",
+              "status": "PASS",
+              "conclusion": "无",
+              "basis": "读音与现有栏目及常见负面词不构成谐音，拼音 dace 唯一"
+            },
+            {
+              "code": "CH-MARK",
+              "label": "商标初查",
+              "status": "PASS",
+              "conclusion": "初查未见同名",
+              "basis": "规则化冲突词表 28 条双向比对未命中；正式注册前仍需官方检索"
+            },
+            {
+              "code": "CH-HANDLE",
+              "label": "域名与账号初查",
+              "status": "PASS",
+              "conclusion": "slug 可用",
+              "basis": "dace（4 字符）未在占用样例清单"
+            },
+            {
+              "code": "CH-DUP",
+              "label": "与现有栏目重名",
+              "status": "PASS",
+              "conclusion": "无",
+              "basis": "与 6 个栏目名及另外 17 个候选逐一比对，无重名与子串包含"
+            }
+          ],
+          "failed": [],
+          "verdict": "PASS"
+        }
+      ]
+    },
+    {
+      "id": "S4",
+      "name": "空间服务",
+      "domain_en": "space services",
+      "intent": "承载场地预订、房间使用与现场服务",
+      "candidates": [
+        {
+          "id": "S4-A",
+          "section_id": "S4",
+          "section_name": "空间服务",
+          "name_zh": "订场",
+          "name_en": "Bookings",
+          "pinyin": "ding chang",
+          "slug": "dingchang",
+          "style": "descriptive",
+          "rationale": "订场直述动作，与预订表单字段一一对应。",
+          "checks": [
+            {
+              "code": "CH-LEN",
+              "label": "字数与中英对应",
+              "status": "PASS",
+              "conclusion": "合规",
+              "basis": "中文 2 字，英文 1 词 8 字符，非拼音转写"
+            },
+            {
+              "code": "CH-BAN",
+              "label": "违禁词命中",
+              "status": "PASS",
+              "conclusion": "0 命中",
+              "basis": "逐条比对 35 条禁用词（中文 27 + 英文 8），未命中"
+            },
+            {
+              "code": "CH-HOMO",
+              "label": "谐音歧义",
+              "status": "PASS",
+              "conclusion": "无",
+              "basis": "读音与现有栏目及常见负面词不构成谐音，拼音 dingchang 唯一"
+            },
+            {
+              "code": "CH-MARK",
+              "label": "商标初查",
+              "status": "PASS",
+              "conclusion": "初查未见同名",
+              "basis": "规则化冲突词表 28 条双向比对未命中；正式注册前仍需官方检索"
+            },
+            {
+              "code": "CH-HANDLE",
+              "label": "域名与账号初查",
+              "status": "PASS",
+              "conclusion": "slug 可用",
+              "basis": "dingchang（9 字符）未在占用样例清单"
+            },
+            {
+              "code": "CH-DUP",
+              "label": "与现有栏目重名",
+              "status": "PASS",
+              "conclusion": "无",
+              "basis": "与 6 个栏目名及另外 17 个候选逐一比对，无重名与子串包含"
+            }
+          ],
+          "failed": [],
+          "verdict": "PASS"
+        },
+        {
+          "id": "S4-B",
+          "section_id": "S4",
+          "section_name": "空间服务",
+          "name_zh": "房间簿",
+          "name_en": "Room Ledger",
+          "pinyin": "fang jian bu",
+          "slug": "fangjianbu",
+          "style": "descriptive",
+          "rationale": "簿对应逐条可核对的房间使用记录。",
+          "checks": [
+            {
+              "code": "CH-LEN",
+              "label": "字数与中英对应",
+              "status": "PASS",
+              "conclusion": "合规",
+              "basis": "中文 3 字，英文 2 词 11 字符，非拼音转写"
+            },
+            {
+              "code": "CH-BAN",
+              "label": "违禁词命中",
+              "status": "PASS",
+              "conclusion": "0 命中",
+              "basis": "逐条比对 35 条禁用词（中文 27 + 英文 8），未命中"
+            },
+            {
+              "code": "CH-HOMO",
+              "label": "谐音歧义",
+              "status": "PASS",
+              "conclusion": "无",
+              "basis": "读音与现有栏目及常见负面词不构成谐音，拼音 fangjianbu 唯一"
+            },
+            {
+              "code": "CH-MARK",
+              "label": "商标初查",
+              "status": "PASS",
+              "conclusion": "初查未见同名",
+              "basis": "规则化冲突词表 28 条双向比对未命中；正式注册前仍需官方检索"
+            },
+            {
+              "code": "CH-HANDLE",
+              "label": "域名与账号初查",
+              "status": "PASS",
+              "conclusion": "slug 可用",
+              "basis": "fangjianbu（10 字符）未在占用样例清单"
+            },
+            {
+              "code": "CH-DUP",
+              "label": "与现有栏目重名",
+              "status": "PASS",
+              "conclusion": "无",
+              "basis": "与 6 个栏目名及另外 17 个候选逐一比对，无重名与子串包含"
+            }
+          ],
+          "failed": [],
+          "verdict": "PASS"
+        },
+        {
+          "id": "S4-C",
+          "section_id": "S4",
+          "section_name": "空间服务",
+          "name_zh": "场务",
+          "name_en": "Ops Desk",
+          "pinyin": "chang wu",
+          "slug": "changwu",
+          "style": "descriptive",
+          "rationale": "场务指向现场服务人员的作业台面。",
+          "checks": [
+            {
+              "code": "CH-LEN",
+              "label": "字数与中英对应",
+              "status": "PASS",
+              "conclusion": "合规",
+              "basis": "中文 2 字，英文 2 词 8 字符，非拼音转写"
+            },
+            {
+              "code": "CH-BAN",
+              "label": "违禁词命中",
+              "status": "PASS",
+              "conclusion": "0 命中",
+              "basis": "逐条比对 35 条禁用词（中文 27 + 英文 8），未命中"
+            },
+            {
+              "code": "CH-HOMO",
+              "label": "谐音歧义",
+              "status": "PASS",
+              "conclusion": "无",
+              "basis": "读音与现有栏目及常见负面词不构成谐音，拼音 changwu 唯一"
+            },
+            {
+              "code": "CH-MARK",
+              "label": "商标初查",
+              "status": "PASS",
+              "conclusion": "初查未见同名",
+              "basis": "规则化冲突词表 28 条双向比对未命中；正式注册前仍需官方检索"
+            },
+            {
+              "code": "CH-HANDLE",
+              "label": "域名与账号初查",
+              "status": "PASS",
+              "conclusion": "slug 可用",
+              "basis": "changwu（7 字符）未在占用样例清单"
+            },
+            {
+              "code": "CH-DUP",
+              "label": "与现有栏目重名",
+              "status": "PASS",
+              "conclusion": "无",
+              "basis": "与 6 个栏目名及另外 17 个候选逐一比对，无重名与子串包含"
+            }
+          ],
+          "failed": [],
+          "verdict": "PASS"
+        }
+      ]
+    },
+    {
+      "id": "S5",
+      "name": "会员权益",
+      "domain_en": "member benefits",
+      "intent": "展示会员可用的权益、礼遇与使用记录",
+      "candidates": [
+        {
+          "id": "S5-A",
+          "section_id": "S5",
+          "section_name": "会员权益",
+          "name_zh": "权益册",
+          "name_en": "Benefits",
+          "pinyin": "quan yi ce",
+          "slug": "quanyice",
+          "style": "descriptive",
+          "rationale": "册表示可逐条查看的权益清单，与权益条目结构一致。",
+          "checks": [
+            {
+              "code": "CH-LEN",
+              "label": "字数与中英对应",
+              "status": "PASS",
+              "conclusion": "合规",
+              "basis": "中文 3 字，英文 1 词 8 字符，非拼音转写"
+            },
+            {
+              "code": "CH-BAN",
+              "label": "违禁词命中",
+              "status": "PASS",
+              "conclusion": "0 命中",
+              "basis": "逐条比对 35 条禁用词（中文 27 + 英文 8），未命中"
+            },
+            {
+              "code": "CH-HOMO",
+              "label": "谐音歧义",
+              "status": "PASS",
+              "conclusion": "无",
+              "basis": "读音与现有栏目及常见负面词不构成谐音，拼音 quanyice 唯一"
+            },
+            {
+              "code": "CH-MARK",
+              "label": "商标初查",
+              "status": "PASS",
+              "conclusion": "初查未见同名",
+              "basis": "规则化冲突词表 28 条双向比对未命中；正式注册前仍需官方检索"
+            },
+            {
+              "code": "CH-HANDLE",
+              "label": "域名与账号初查",
+              "status": "PASS",
+              "conclusion": "slug 可用",
+              "basis": "quanyice（8 字符）未在占用样例清单"
+            },
+            {
+              "code": "CH-DUP",
+              "label": "与现有栏目重名",
+              "status": "PASS",
+              "conclusion": "无",
+              "basis": "与 6 个栏目名及另外 17 个候选逐一比对，无重名与子串包含"
+            }
+          ],
+          "failed": [],
+          "verdict": "PASS"
+        },
+        {
+          "id": "S5-B",
+          "section_id": "S5",
+          "section_name": "会员权益",
+          "name_zh": "礼遇单",
+          "name_en": "Privileges",
+          "pinyin": "li yu dan",
+          "slug": "liyudan",
+          "style": "descriptive",
+          "rationale": "单强调可核销的礼遇凭据，与核销流程对应。",
+          "checks": [
+            {
+              "code": "CH-LEN",
+              "label": "字数与中英对应",
+              "status": "PASS",
+              "conclusion": "合规",
+              "basis": "中文 3 字，英文 1 词 10 字符，非拼音转写"
+            },
+            {
+              "code": "CH-BAN",
+              "label": "违禁词命中",
+              "status": "PASS",
+              "conclusion": "0 命中",
+              "basis": "逐条比对 35 条禁用词（中文 27 + 英文 8），未命中"
+            },
+            {
+              "code": "CH-HOMO",
+              "label": "谐音歧义",
+              "status": "PASS",
+              "conclusion": "无",
+              "basis": "读音与现有栏目及常见负面词不构成谐音，拼音 liyudan 唯一"
+            },
+            {
+              "code": "CH-MARK",
+              "label": "商标初查",
+              "status": "PASS",
+              "conclusion": "初查未见同名",
+              "basis": "规则化冲突词表 28 条双向比对未命中；正式注册前仍需官方检索"
+            },
+            {
+              "code": "CH-HANDLE",
+              "label": "域名与账号初查",
+              "status": "PASS",
+              "conclusion": "slug 可用",
+              "basis": "liyudan（7 字符）未在占用样例清单"
+            },
+            {
+              "code": "CH-DUP",
+              "label": "与现有栏目重名",
+              "status": "PASS",
+              "conclusion": "无",
+              "basis": "与 6 个栏目名及另外 17 个候选逐一比对，无重名与子串包含"
+            }
+          ],
+          "failed": [],
+          "verdict": "PASS"
+        },
+        {
+          "id": "S5-C",
+          "section_id": "S5",
+          "section_name": "会员权益",
+          "name_zh": "会员簿",
+          "name_en": "Member Book",
+          "pinyin": "hui yuan bu",
+          "slug": "huiyuanbu",
+          "style": "descriptive",
+          "rationale": "簿强调会员名册与身份信息，与档案字段一致。",
+          "checks": [
+            {
+              "code": "CH-LEN",
+              "label": "字数与中英对应",
+              "status": "PASS",
+              "conclusion": "合规",
+              "basis": "中文 3 字，英文 2 词 11 字符，非拼音转写"
+            },
+            {
+              "code": "CH-BAN",
+              "label": "违禁词命中",
+              "status": "PASS",
+              "conclusion": "0 命中",
+              "basis": "逐条比对 35 条禁用词（中文 27 + 英文 8），未命中"
+            },
+            {
+              "code": "CH-HOMO",
+              "label": "谐音歧义",
+              "status": "PASS",
+              "conclusion": "无",
+              "basis": "读音与现有栏目及常见负面词不构成谐音，拼音 huiyuanbu 唯一"
+            },
+            {
+              "code": "CH-MARK",
+              "label": "商标初查",
+              "status": "PASS",
+              "conclusion": "初查未见同名",
+              "basis": "规则化冲突词表 28 条双向比对未命中；正式注册前仍需官方检索"
+            },
+            {
+              "code": "CH-HANDLE",
+              "label": "域名与账号初查",
+              "status": "PASS",
+              "conclusion": "slug 可用",
+              "basis": "huiyuanbu（9 字符）未在占用样例清单"
+            },
+            {
+              "code": "CH-DUP",
+              "label": "与现有栏目重名",
+              "status": "PASS",
+              "conclusion": "无",
+              "basis": "与 6 个栏目名及另外 17 个候选逐一比对，无重名与子串包含"
+            }
+          ],
+          "failed": [],
+          "verdict": "PASS"
+        }
+      ]
+    },
+    {
+      "id": "S6",
+      "name": "招商合作",
+      "domain_en": "partnership recruitment",
+      "intent": "管理意向合作方、入驻流程与招募活动",
+      "candidates": [
+        {
+          "id": "S6-A",
+          "section_id": "S6",
+          "section_name": "招商合作",
+          "name_zh": "招募台",
+          "name_en": "Recruit Desk",
+          "pinyin": "zhao mu tai",
+          "slug": "zhaomutai",
+          "style": "descriptive",
+          "rationale": "招募台对应招募活动的操作台，与入驻漏斗对应。",
+          "checks": [
+            {
+              "code": "CH-LEN",
+              "label": "字数与中英对应",
+              "status": "PASS",
+              "conclusion": "合规",
+              "basis": "中文 3 字，英文 2 词 12 字符，非拼音转写"
+            },
+            {
+              "code": "CH-BAN",
+              "label": "违禁词命中",
+              "status": "PASS",
+              "conclusion": "0 命中",
+              "basis": "逐条比对 35 条禁用词（中文 27 + 英文 8），未命中"
+            },
+            {
+              "code": "CH-HOMO",
+              "label": "谐音歧义",
+              "status": "PASS",
+              "conclusion": "无",
+              "basis": "读音与现有栏目及常见负面词不构成谐音，拼音 zhaomutai 唯一"
+            },
+            {
+              "code": "CH-MARK",
+              "label": "商标初查",
+              "status": "PASS",
+              "conclusion": "初查未见同名",
+              "basis": "规则化冲突词表 28 条双向比对未命中；正式注册前仍需官方检索"
+            },
+            {
+              "code": "CH-HANDLE",
+              "label": "域名与账号初查",
+              "status": "PASS",
+              "conclusion": "slug 可用",
+              "basis": "zhaomutai（9 字符）未在占用样例清单"
+            },
+            {
+              "code": "CH-DUP",
+              "label": "与现有栏目重名",
+              "status": "PASS",
+              "conclusion": "无",
+              "basis": "与 6 个栏目名及另外 17 个候选逐一比对，无重名与子串包含"
+            }
+          ],
+          "failed": [],
+          "verdict": "PASS"
+        },
+        {
+          "id": "S6-B",
+          "section_id": "S6",
+          "section_name": "招商合作",
+          "name_zh": "入驻通",
+          "name_en": "Move-in",
+          "pinyin": "ru zhu tong",
+          "slug": "ruzhutong",
+          "style": "descriptive",
+          "rationale": "入驻通表示入驻流程的办理入口，通表示通道。",
+          "checks": [
+            {
+              "code": "CH-LEN",
+              "label": "字数与中英对应",
+              "status": "PASS",
+              "conclusion": "合规",
+              "basis": "中文 3 字，英文 1 词 7 字符，非拼音转写"
+            },
+            {
+              "code": "CH-BAN",
+              "label": "违禁词命中",
+              "status": "PASS",
+              "conclusion": "0 命中",
+              "basis": "逐条比对 35 条禁用词（中文 27 + 英文 8），未命中"
+            },
+            {
+              "code": "CH-HOMO",
+              "label": "谐音歧义",
+              "status": "PASS",
+              "conclusion": "无",
+              "basis": "读音与现有栏目及常见负面词不构成谐音，拼音 ruzhutong 唯一"
+            },
+            {
+              "code": "CH-MARK",
+              "label": "商标初查",
+              "status": "PASS",
+              "conclusion": "初查未见同名",
+              "basis": "规则化冲突词表 28 条双向比对未命中；正式注册前仍需官方检索"
+            },
+            {
+              "code": "CH-HANDLE",
+              "label": "域名与账号初查",
+              "status": "PASS",
+              "conclusion": "slug 可用",
+              "basis": "ruzhutong（9 字符）未在占用样例清单"
+            },
+            {
+              "code": "CH-DUP",
+              "label": "与现有栏目重名",
+              "status": "PASS",
+              "conclusion": "无",
+              "basis": "与 6 个栏目名及另外 17 个候选逐一比对，无重名与子串包含"
+            }
+          ],
+          "failed": [],
+          "verdict": "PASS"
+        },
+        {
+          "id": "S6-C",
+          "section_id": "S6",
+          "section_name": "招商合作",
+          "name_zh": "来场",
+          "name_en": "Arrival",
+          "pinyin": "lai chang",
+          "slug": "laichang",
+          "style": "evocative",
+          "rationale": "两字短名，指向到访与入驻，需副标题说明指招商合作。",
+          "checks": [
+            {
+              "code": "CH-LEN",
+              "label": "字数与中英对应",
+              "status": "PASS",
+              "conclusion": "合规",
+              "basis": "中文 2 字，英文 1 词 7 字符，非拼音转写"
+            },
+            {
+              "code": "CH-BAN",
+              "label": "违禁词命中",
+              "status": "PASS",
+              "conclusion": "0 命中",
+              "basis": "逐条比对 35 条禁用词（中文 27 + 英文 8），未命中"
+            },
+            {
+              "code": "CH-HOMO",
+              "label": "谐音歧义",
+              "status": "PASS",
+              "conclusion": "无",
+              "basis": "读音与现有栏目及常见负面词不构成谐音，拼音 laichang 唯一"
+            },
+            {
+              "code": "CH-MARK",
+              "label": "商标初查",
+              "status": "PASS",
+              "conclusion": "初查未见同名",
+              "basis": "规则化冲突词表 28 条双向比对未命中；正式注册前仍需官方检索"
+            },
+            {
+              "code": "CH-HANDLE",
+              "label": "域名与账号初查",
+              "status": "PASS",
+              "conclusion": "slug 可用",
+              "basis": "laichang（8 字符）未在占用样例清单"
+            },
+            {
+              "code": "CH-DUP",
+              "label": "与现有栏目重名",
+              "status": "PASS",
+              "conclusion": "无",
+              "basis": "与 6 个栏目名及另外 17 个候选逐一比对，无重名与子串包含"
+            }
+          ],
+          "failed": [],
+          "verdict": "PASS"
+        }
+      ]
+    }
+  ],
+  "records": [
+    {
+      "id": "S1-A",
+      "section_id": "S1",
+      "section_name": "资源对接",
+      "name_zh": "引荐台",
+      "name_en": "Referral Desk",
+      "pinyin": "yin jian tai",
+      "slug": "yinjiantai",
+      "style": "descriptive",
+      "rationale": "引荐直述撮合动作，台表示工作台面，读字即可推断用途。",
+      "checks": [
+        {
+          "code": "CH-LEN",
+          "label": "字数与中英对应",
+          "status": "PASS",
+          "conclusion": "合规",
+          "basis": "中文 3 字，英文 2 词 13 字符，非拼音转写"
+        },
+        {
+          "code": "CH-BAN",
+          "label": "违禁词命中",
+          "status": "PASS",
+          "conclusion": "0 命中",
+          "basis": "逐条比对 35 条禁用词（中文 27 + 英文 8），未命中"
+        },
+        {
+          "code": "CH-HOMO",
+          "label": "谐音歧义",
+          "status": "PASS",
+          "conclusion": "无",
+          "basis": "读音与现有栏目及常见负面词不构成谐音，拼音 yinjiantai 唯一"
+        },
+        {
+          "code": "CH-MARK",
+          "label": "商标初查",
+          "status": "PASS",
+          "conclusion": "初查未见同名",
+          "basis": "规则化冲突词表 28 条双向比对未命中；正式注册前仍需官方检索"
+        },
+        {
+          "code": "CH-HANDLE",
+          "label": "域名与账号初查",
+          "status": "PASS",
+          "conclusion": "slug 可用",
+          "basis": "yinjiantai（10 字符）未在占用样例清单"
+        },
+        {
+          "code": "CH-DUP",
+          "label": "与现有栏目重名",
+          "status": "PASS",
+          "conclusion": "无",
+          "basis": "与 6 个栏目名及另外 17 个候选逐一比对，无重名与子串包含"
+        }
+      ],
+      "failed": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "S1-B",
+      "section_id": "S1",
+      "section_name": "资源对接",
+      "name_zh": "对接厅",
+      "name_en": "Match Room",
+      "pinyin": "dui jie ting",
+      "slug": "duijieting",
+      "style": "descriptive",
+      "rationale": "厅对应线下与线上会面的场所属性，与撮合场景一致。",
+      "checks": [
+        {
+          "code": "CH-LEN",
+          "label": "字数与中英对应",
+          "status": "PASS",
+          "conclusion": "合规",
+          "basis": "中文 3 字，英文 2 词 10 字符，非拼音转写"
+        },
+        {
+          "code": "CH-BAN",
+          "label": "违禁词命中",
+          "status": "PASS",
+          "conclusion": "0 命中",
+          "basis": "逐条比对 35 条禁用词（中文 27 + 英文 8），未命中"
+        },
+        {
+          "code": "CH-HOMO",
+          "label": "谐音歧义",
+          "status": "PASS",
+          "conclusion": "无",
+          "basis": "读音与现有栏目及常见负面词不构成谐音，拼音 duijieting 唯一"
+        },
+        {
+          "code": "CH-MARK",
+          "label": "商标初查",
+          "status": "PASS",
+          "conclusion": "初查未见同名",
+          "basis": "规则化冲突词表 28 条双向比对未命中；正式注册前仍需官方检索"
+        },
+        {
+          "code": "CH-HANDLE",
+          "label": "域名与账号初查",
+          "status": "PASS",
+          "conclusion": "slug 可用",
+          "basis": "duijieting（10 字符）未在占用样例清单"
+        },
+        {
+          "code": "CH-DUP",
+          "label": "与现有栏目重名",
+          "status": "PASS",
+          "conclusion": "无",
+          "basis": "与 6 个栏目名及另外 17 个候选逐一比对，无重名与子串包含"
+        }
+      ],
+      "failed": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "S1-C",
+      "section_id": "S1",
+      "section_name": "资源对接",
+      "name_zh": "联脉",
+      "name_en": "Linkline",
+      "pinyin": "lian mai",
+      "slug": "lianmai",
+      "style": "evocative",
+      "rationale": "两字短名，联动与脉络的合成，需要一句副标题说清所指。",
+      "checks": [
+        {
+          "code": "CH-LEN",
+          "label": "字数与中英对应",
+          "status": "PASS",
+          "conclusion": "合规",
+          "basis": "中文 2 字，英文 1 词 8 字符，非拼音转写"
+        },
+        {
+          "code": "CH-BAN",
+          "label": "违禁词命中",
+          "status": "PASS",
+          "conclusion": "0 命中",
+          "basis": "逐条比对 35 条禁用词（中文 27 + 英文 8），未命中"
+        },
+        {
+          "code": "CH-HOMO",
+          "label": "谐音歧义",
+          "status": "PASS",
+          "conclusion": "无",
+          "basis": "读音与现有栏目及常见负面词不构成谐音，拼音 lianmai 唯一"
+        },
+        {
+          "code": "CH-MARK",
+          "label": "商标初查",
+          "status": "PASS",
+          "conclusion": "初查未见同名",
+          "basis": "规则化冲突词表 28 条双向比对未命中；正式注册前仍需官方检索"
+        },
+        {
+          "code": "CH-HANDLE",
+          "label": "域名与账号初查",
+          "status": "PASS",
+          "conclusion": "slug 可用",
+          "basis": "lianmai（7 字符）未在占用样例清单"
+        },
+        {
+          "code": "CH-DUP",
+          "label": "与现有栏目重名",
+          "status": "PASS",
+          "conclusion": "无",
+          "basis": "与 6 个栏目名及另外 17 个候选逐一比对，无重名与子串包含"
+        }
+      ],
+      "failed": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "S2-A",
+      "section_id": "S2",
+      "section_name": "活动日历",
+      "name_zh": "场次",
+      "name_en": "Sessions",
+      "pinyin": "chang ci",
+      "slug": "changci",
+      "style": "descriptive",
+      "rationale": "场次直述单场活动的计数单位，与报名记录一一对应。",
+      "checks": [
+        {
+          "code": "CH-LEN",
+          "label": "字数与中英对应",
+          "status": "PASS",
+          "conclusion": "合规",
+          "basis": "中文 2 字，英文 1 词 8 字符，非拼音转写"
+        },
+        {
+          "code": "CH-BAN",
+          "label": "违禁词命中",
+          "status": "PASS",
+          "conclusion": "0 命中",
+          "basis": "逐条比对 35 条禁用词（中文 27 + 英文 8），未命中"
+        },
+        {
+          "code": "CH-HOMO",
+          "label": "谐音歧义",
+          "status": "PASS",
+          "conclusion": "无",
+          "basis": "读音与现有栏目及常见负面词不构成谐音，拼音 changci 唯一"
+        },
+        {
+          "code": "CH-MARK",
+          "label": "商标初查",
+          "status": "PASS",
+          "conclusion": "初查未见同名",
+          "basis": "规则化冲突词表 28 条双向比对未命中；正式注册前仍需官方检索"
+        },
+        {
+          "code": "CH-HANDLE",
+          "label": "域名与账号初查",
+          "status": "PASS",
+          "conclusion": "slug 可用",
+          "basis": "changci（7 字符）未在占用样例清单"
+        },
+        {
+          "code": "CH-DUP",
+          "label": "与现有栏目重名",
+          "status": "PASS",
+          "conclusion": "无",
+          "basis": "与 6 个栏目名及另外 17 个候选逐一比对，无重名与子串包含"
+        }
+      ],
+      "failed": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "S2-B",
+      "section_id": "S2",
+      "section_name": "活动日历",
+      "name_zh": "会期",
+      "name_en": "Meet Calendar",
+      "pinyin": "hui qi",
+      "slug": "huiqi",
+      "style": "descriptive",
+      "rationale": "会期强调时间跨度，与日历视图的区间展示一致。",
+      "checks": [
+        {
+          "code": "CH-LEN",
+          "label": "字数与中英对应",
+          "status": "PASS",
+          "conclusion": "合规",
+          "basis": "中文 2 字，英文 2 词 13 字符，非拼音转写"
+        },
+        {
+          "code": "CH-BAN",
+          "label": "违禁词命中",
+          "status": "PASS",
+          "conclusion": "0 命中",
+          "basis": "逐条比对 35 条禁用词（中文 27 + 英文 8），未命中"
+        },
+        {
+          "code": "CH-HOMO",
+          "label": "谐音歧义",
+          "status": "PASS",
+          "conclusion": "无",
+          "basis": "读音与现有栏目及常见负面词不构成谐音，拼音 huiqi 唯一"
+        },
+        {
+          "code": "CH-MARK",
+          "label": "商标初查",
+          "status": "PASS",
+          "conclusion": "初查未见同名",
+          "basis": "规则化冲突词表 28 条双向比对未命中；正式注册前仍需官方检索"
+        },
+        {
+          "code": "CH-HANDLE",
+          "label": "域名与账号初查",
+          "status": "PASS",
+          "conclusion": "slug 可用",
+          "basis": "huiqi（5 字符）未在占用样例清单"
+        },
+        {
+          "code": "CH-DUP",
+          "label": "与现有栏目重名",
+          "status": "PASS",
+          "conclusion": "无",
+          "basis": "与 6 个栏目名及另外 17 个候选逐一比对，无重名与子串包含"
+        }
+      ],
+      "failed": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "S2-C",
+      "section_id": "S2",
+      "section_name": "活动日历",
+      "name_zh": "聚场",
+      "name_en": "Gather",
+      "pinyin": "ju chang",
+      "slug": "juchang",
+      "style": "evocative",
+      "rationale": "聚与场组合，强调聚集属性，需副标题说明指活动日历。",
+      "checks": [
+        {
+          "code": "CH-LEN",
+          "label": "字数与中英对应",
+          "status": "PASS",
+          "conclusion": "合规",
+          "basis": "中文 2 字，英文 1 词 6 字符，非拼音转写"
+        },
+        {
+          "code": "CH-BAN",
+          "label": "违禁词命中",
+          "status": "PASS",
+          "conclusion": "0 命中",
+          "basis": "逐条比对 35 条禁用词（中文 27 + 英文 8），未命中"
+        },
+        {
+          "code": "CH-HOMO",
+          "label": "谐音歧义",
+          "status": "PASS",
+          "conclusion": "无",
+          "basis": "读音与现有栏目及常见负面词不构成谐音，拼音 juchang 唯一"
+        },
+        {
+          "code": "CH-MARK",
+          "label": "商标初查",
+          "status": "PASS",
+          "conclusion": "初查未见同名",
+          "basis": "规则化冲突词表 28 条双向比对未命中；正式注册前仍需官方检索"
+        },
+        {
+          "code": "CH-HANDLE",
+          "label": "域名与账号初查",
+          "status": "PASS",
+          "conclusion": "slug 可用",
+          "basis": "juchang（7 字符）未在占用样例清单"
+        },
+        {
+          "code": "CH-DUP",
+          "label": "与现有栏目重名",
+          "status": "PASS",
+          "conclusion": "无",
+          "basis": "与 6 个栏目名及另外 17 个候选逐一比对，无重名与子串包含"
+        }
+      ],
+      "failed": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "S3-A",
+      "section_id": "S3",
+      "section_name": "知识库",
+      "name_zh": "问库",
+      "name_en": "Askbase",
+      "pinyin": "wen ku",
+      "slug": "wenku",
+      "style": "evocative",
+      "rationale": "问与库组合，指向可检索的问答沉淀，两字便于图标展示。",
+      "checks": [
+        {
+          "code": "CH-LEN",
+          "label": "字数与中英对应",
+          "status": "PASS",
+          "conclusion": "合规",
+          "basis": "中文 2 字，英文 1 词 7 字符，非拼音转写"
+        },
+        {
+          "code": "CH-BAN",
+          "label": "违禁词命中",
+          "status": "PASS",
+          "conclusion": "0 命中",
+          "basis": "逐条比对 35 条禁用词（中文 27 + 英文 8），未命中"
+        },
+        {
+          "code": "CH-HOMO",
+          "label": "谐音歧义",
+          "status": "PASS",
+          "conclusion": "无",
+          "basis": "读音与现有栏目及常见负面词不构成谐音，拼音 wenku 唯一"
+        },
+        {
+          "code": "CH-MARK",
+          "label": "商标初查",
+          "status": "PASS",
+          "conclusion": "初查未见同名",
+          "basis": "规则化冲突词表 28 条双向比对未命中；正式注册前仍需官方检索"
+        },
+        {
+          "code": "CH-HANDLE",
+          "label": "域名与账号初查",
+          "status": "PASS",
+          "conclusion": "slug 可用",
+          "basis": "wenku（5 字符）未在占用样例清单"
+        },
+        {
+          "code": "CH-DUP",
+          "label": "与现有栏目重名",
+          "status": "PASS",
+          "conclusion": "无",
+          "basis": "与 6 个栏目名及另外 17 个候选逐一比对，无重名与子串包含"
+        }
+      ],
+      "failed": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "S3-B",
+      "section_id": "S3",
+      "section_name": "知识库",
+      "name_zh": "经验册",
+      "name_en": "Playbook",
+      "pinyin": "jing yan ce",
+      "slug": "jingyance",
+      "style": "descriptive",
+      "rationale": "册对应可翻页的经验合集，与文档结构一致。",
+      "checks": [
+        {
+          "code": "CH-LEN",
+          "label": "字数与中英对应",
+          "status": "PASS",
+          "conclusion": "合规",
+          "basis": "中文 3 字，英文 1 词 8 字符，非拼音转写"
+        },
+        {
+          "code": "CH-BAN",
+          "label": "违禁词命中",
+          "status": "PASS",
+          "conclusion": "0 命中",
+          "basis": "逐条比对 35 条禁用词（中文 27 + 英文 8），未命中"
+        },
+        {
+          "code": "CH-HOMO",
+          "label": "谐音歧义",
+          "status": "PASS",
+          "conclusion": "无",
+          "basis": "读音与现有栏目及常见负面词不构成谐音，拼音 jingyance 唯一"
+        },
+        {
+          "code": "CH-MARK",
+          "label": "商标初查",
+          "status": "PASS",
+          "conclusion": "初查未见同名",
+          "basis": "规则化冲突词表 28 条双向比对未命中；正式注册前仍需官方检索"
+        },
+        {
+          "code": "CH-HANDLE",
+          "label": "域名与账号初查",
+          "status": "PASS",
+          "conclusion": "slug 可用",
+          "basis": "jingyance（9 字符）未在占用样例清单"
+        },
+        {
+          "code": "CH-DUP",
+          "label": "与现有栏目重名",
+          "status": "PASS",
+          "conclusion": "无",
+          "basis": "与 6 个栏目名及另外 17 个候选逐一比对，无重名与子串包含"
+        }
+      ],
+      "failed": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "S3-C",
+      "section_id": "S3",
+      "section_name": "知识库",
+      "name_zh": "答册",
+      "name_en": "Q&A Book",
+      "pinyin": "da ce",
+      "slug": "dace",
+      "style": "descriptive",
+      "rationale": "答册与问库呼应，明确内容形态是成套问答。",
+      "checks": [
+        {
+          "code": "CH-LEN",
+          "label": "字数与中英对应",
+          "status": "PASS",
+          "conclusion": "合规",
+          "basis": "中文 2 字，英文 2 词 8 字符，非拼音转写"
+        },
+        {
+          "code": "CH-BAN",
+          "label": "违禁词命中",
+          "status": "PASS",
+          "conclusion": "0 命中",
+          "basis": "逐条比对 35 条禁用词（中文 27 + 英文 8），未命中"
+        },
+        {
+          "code": "CH-HOMO",
+          "label": "谐音歧义",
+          "status": "PASS",
+          "conclusion": "无",
+          "basis": "读音与现有栏目及常见负面词不构成谐音，拼音 dace 唯一"
+        },
+        {
+          "code": "CH-MARK",
+          "label": "商标初查",
+          "status": "PASS",
+          "conclusion": "初查未见同名",
+          "basis": "规则化冲突词表 28 条双向比对未命中；正式注册前仍需官方检索"
+        },
+        {
+          "code": "CH-HANDLE",
+          "label": "域名与账号初查",
+          "status": "PASS",
+          "conclusion": "slug 可用",
+          "basis": "dace（4 字符）未在占用样例清单"
+        },
+        {
+          "code": "CH-DUP",
+          "label": "与现有栏目重名",
+          "status": "PASS",
+          "conclusion": "无",
+          "basis": "与 6 个栏目名及另外 17 个候选逐一比对，无重名与子串包含"
+        }
+      ],
+      "failed": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "S4-A",
+      "section_id": "S4",
+      "section_name": "空间服务",
+      "name_zh": "订场",
+      "name_en": "Bookings",
+      "pinyin": "ding chang",
+      "slug": "dingchang",
+      "style": "descriptive",
+      "rationale": "订场直述动作，与预订表单字段一一对应。",
+      "checks": [
+        {
+          "code": "CH-LEN",
+          "label": "字数与中英对应",
+          "status": "PASS",
+          "conclusion": "合规",
+          "basis": "中文 2 字，英文 1 词 8 字符，非拼音转写"
+        },
+        {
+          "code": "CH-BAN",
+          "label": "违禁词命中",
+          "status": "PASS",
+          "conclusion": "0 命中",
+          "basis": "逐条比对 35 条禁用词（中文 27 + 英文 8），未命中"
+        },
+        {
+          "code": "CH-HOMO",
+          "label": "谐音歧义",
+          "status": "PASS",
+          "conclusion": "无",
+          "basis": "读音与现有栏目及常见负面词不构成谐音，拼音 dingchang 唯一"
+        },
+        {
+          "code": "CH-MARK",
+          "label": "商标初查",
+          "status": "PASS",
+          "conclusion": "初查未见同名",
+          "basis": "规则化冲突词表 28 条双向比对未命中；正式注册前仍需官方检索"
+        },
+        {
+          "code": "CH-HANDLE",
+          "label": "域名与账号初查",
+          "status": "PASS",
+          "conclusion": "slug 可用",
+          "basis": "dingchang（9 字符）未在占用样例清单"
+        },
+        {
+          "code": "CH-DUP",
+          "label": "与现有栏目重名",
+          "status": "PASS",
+          "conclusion": "无",
+          "basis": "与 6 个栏目名及另外 17 个候选逐一比对，无重名与子串包含"
+        }
+      ],
+      "failed": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "S4-B",
+      "section_id": "S4",
+      "section_name": "空间服务",
+      "name_zh": "房间簿",
+      "name_en": "Room Ledger",
+      "pinyin": "fang jian bu",
+      "slug": "fangjianbu",
+      "style": "descriptive",
+      "rationale": "簿对应逐条可核对的房间使用记录。",
+      "checks": [
+        {
+          "code": "CH-LEN",
+          "label": "字数与中英对应",
+          "status": "PASS",
+          "conclusion": "合规",
+          "basis": "中文 3 字，英文 2 词 11 字符，非拼音转写"
+        },
+        {
+          "code": "CH-BAN",
+          "label": "违禁词命中",
+          "status": "PASS",
+          "conclusion": "0 命中",
+          "basis": "逐条比对 35 条禁用词（中文 27 + 英文 8），未命中"
+        },
+        {
+          "code": "CH-HOMO",
+          "label": "谐音歧义",
+          "status": "PASS",
+          "conclusion": "无",
+          "basis": "读音与现有栏目及常见负面词不构成谐音，拼音 fangjianbu 唯一"
+        },
+        {
+          "code": "CH-MARK",
+          "label": "商标初查",
+          "status": "PASS",
+          "conclusion": "初查未见同名",
+          "basis": "规则化冲突词表 28 条双向比对未命中；正式注册前仍需官方检索"
+        },
+        {
+          "code": "CH-HANDLE",
+          "label": "域名与账号初查",
+          "status": "PASS",
+          "conclusion": "slug 可用",
+          "basis": "fangjianbu（10 字符）未在占用样例清单"
+        },
+        {
+          "code": "CH-DUP",
+          "label": "与现有栏目重名",
+          "status": "PASS",
+          "conclusion": "无",
+          "basis": "与 6 个栏目名及另外 17 个候选逐一比对，无重名与子串包含"
+        }
+      ],
+      "failed": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "S4-C",
+      "section_id": "S4",
+      "section_name": "空间服务",
+      "name_zh": "场务",
+      "name_en": "Ops Desk",
+      "pinyin": "chang wu",
+      "slug": "changwu",
+      "style": "descriptive",
+      "rationale": "场务指向现场服务人员的作业台面。",
+      "checks": [
+        {
+          "code": "CH-LEN",
+          "label": "字数与中英对应",
+          "status": "PASS",
+          "conclusion": "合规",
+          "basis": "中文 2 字，英文 2 词 8 字符，非拼音转写"
+        },
+        {
+          "code": "CH-BAN",
+          "label": "违禁词命中",
+          "status": "PASS",
+          "conclusion": "0 命中",
+          "basis": "逐条比对 35 条禁用词（中文 27 + 英文 8），未命中"
+        },
+        {
+          "code": "CH-HOMO",
+          "label": "谐音歧义",
+          "status": "PASS",
+          "conclusion": "无",
+          "basis": "读音与现有栏目及常见负面词不构成谐音，拼音 changwu 唯一"
+        },
+        {
+          "code": "CH-MARK",
+          "label": "商标初查",
+          "status": "PASS",
+          "conclusion": "初查未见同名",
+          "basis": "规则化冲突词表 28 条双向比对未命中；正式注册前仍需官方检索"
+        },
+        {
+          "code": "CH-HANDLE",
+          "label": "域名与账号初查",
+          "status": "PASS",
+          "conclusion": "slug 可用",
+          "basis": "changwu（7 字符）未在占用样例清单"
+        },
+        {
+          "code": "CH-DUP",
+          "label": "与现有栏目重名",
+          "status": "PASS",
+          "conclusion": "无",
+          "basis": "与 6 个栏目名及另外 17 个候选逐一比对，无重名与子串包含"
+        }
+      ],
+      "failed": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "S5-A",
+      "section_id": "S5",
+      "section_name": "会员权益",
+      "name_zh": "权益册",
+      "name_en": "Benefits",
+      "pinyin": "quan yi ce",
+      "slug": "quanyice",
+      "style": "descriptive",
+      "rationale": "册表示可逐条查看的权益清单，与权益条目结构一致。",
+      "checks": [
+        {
+          "code": "CH-LEN",
+          "label": "字数与中英对应",
+          "status": "PASS",
+          "conclusion": "合规",
+          "basis": "中文 3 字，英文 1 词 8 字符，非拼音转写"
+        },
+        {
+          "code": "CH-BAN",
+          "label": "违禁词命中",
+          "status": "PASS",
+          "conclusion": "0 命中",
+          "basis": "逐条比对 35 条禁用词（中文 27 + 英文 8），未命中"
+        },
+        {
+          "code": "CH-HOMO",
+          "label": "谐音歧义",
+          "status": "PASS",
+          "conclusion": "无",
+          "basis": "读音与现有栏目及常见负面词不构成谐音，拼音 quanyice 唯一"
+        },
+        {
+          "code": "CH-MARK",
+          "label": "商标初查",
+          "status": "PASS",
+          "conclusion": "初查未见同名",
+          "basis": "规则化冲突词表 28 条双向比对未命中；正式注册前仍需官方检索"
+        },
+        {
+          "code": "CH-HANDLE",
+          "label": "域名与账号初查",
+          "status": "PASS",
+          "conclusion": "slug 可用",
+          "basis": "quanyice（8 字符）未在占用样例清单"
+        },
+        {
+          "code": "CH-DUP",
+          "label": "与现有栏目重名",
+          "status": "PASS",
+          "conclusion": "无",
+          "basis": "与 6 个栏目名及另外 17 个候选逐一比对，无重名与子串包含"
+        }
+      ],
+      "failed": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "S5-B",
+      "section_id": "S5",
+      "section_name": "会员权益",
+      "name_zh": "礼遇单",
+      "name_en": "Privileges",
+      "pinyin": "li yu dan",
+      "slug": "liyudan",
+      "style": "descriptive",
+      "rationale": "单强调可核销的礼遇凭据，与核销流程对应。",
+      "checks": [
+        {
+          "code": "CH-LEN",
+          "label": "字数与中英对应",
+          "status": "PASS",
+          "conclusion": "合规",
+          "basis": "中文 3 字，英文 1 词 10 字符，非拼音转写"
+        },
+        {
+          "code": "CH-BAN",
+          "label": "违禁词命中",
+          "status": "PASS",
+          "conclusion": "0 命中",
+          "basis": "逐条比对 35 条禁用词（中文 27 + 英文 8），未命中"
+        },
+        {
+          "code": "CH-HOMO",
+          "label": "谐音歧义",
+          "status": "PASS",
+          "conclusion": "无",
+          "basis": "读音与现有栏目及常见负面词不构成谐音，拼音 liyudan 唯一"
+        },
+        {
+          "code": "CH-MARK",
+          "label": "商标初查",
+          "status": "PASS",
+          "conclusion": "初查未见同名",
+          "basis": "规则化冲突词表 28 条双向比对未命中；正式注册前仍需官方检索"
+        },
+        {
+          "code": "CH-HANDLE",
+          "label": "域名与账号初查",
+          "status": "PASS",
+          "conclusion": "slug 可用",
+          "basis": "liyudan（7 字符）未在占用样例清单"
+        },
+        {
+          "code": "CH-DUP",
+          "label": "与现有栏目重名",
+          "status": "PASS",
+          "conclusion": "无",
+          "basis": "与 6 个栏目名及另外 17 个候选逐一比对，无重名与子串包含"
+        }
+      ],
+      "failed": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "S5-C",
+      "section_id": "S5",
+      "section_name": "会员权益",
+      "name_zh": "会员簿",
+      "name_en": "Member Book",
+      "pinyin": "hui yuan bu",
+      "slug": "huiyuanbu",
+      "style": "descriptive",
+      "rationale": "簿强调会员名册与身份信息，与档案字段一致。",
+      "checks": [
+        {
+          "code": "CH-LEN",
+          "label": "字数与中英对应",
+          "status": "PASS",
+          "conclusion": "合规",
+          "basis": "中文 3 字，英文 2 词 11 字符，非拼音转写"
+        },
+        {
+          "code": "CH-BAN",
+          "label": "违禁词命中",
+          "status": "PASS",
+          "conclusion": "0 命中",
+          "basis": "逐条比对 35 条禁用词（中文 27 + 英文 8），未命中"
+        },
+        {
+          "code": "CH-HOMO",
+          "label": "谐音歧义",
+          "status": "PASS",
+          "conclusion": "无",
+          "basis": "读音与现有栏目及常见负面词不构成谐音，拼音 huiyuanbu 唯一"
+        },
+        {
+          "code": "CH-MARK",
+          "label": "商标初查",
+          "status": "PASS",
+          "conclusion": "初查未见同名",
+          "basis": "规则化冲突词表 28 条双向比对未命中；正式注册前仍需官方检索"
+        },
+        {
+          "code": "CH-HANDLE",
+          "label": "域名与账号初查",
+          "status": "PASS",
+          "conclusion": "slug 可用",
+          "basis": "huiyuanbu（9 字符）未在占用样例清单"
+        },
+        {
+          "code": "CH-DUP",
+          "label": "与现有栏目重名",
+          "status": "PASS",
+          "conclusion": "无",
+          "basis": "与 6 个栏目名及另外 17 个候选逐一比对，无重名与子串包含"
+        }
+      ],
+      "failed": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "S6-A",
+      "section_id": "S6",
+      "section_name": "招商合作",
+      "name_zh": "招募台",
+      "name_en": "Recruit Desk",
+      "pinyin": "zhao mu tai",
+      "slug": "zhaomutai",
+      "style": "descriptive",
+      "rationale": "招募台对应招募活动的操作台，与入驻漏斗对应。",
+      "checks": [
+        {
+          "code": "CH-LEN",
+          "label": "字数与中英对应",
+          "status": "PASS",
+          "conclusion": "合规",
+          "basis": "中文 3 字，英文 2 词 12 字符，非拼音转写"
+        },
+        {
+          "code": "CH-BAN",
+          "label": "违禁词命中",
+          "status": "PASS",
+          "conclusion": "0 命中",
+          "basis": "逐条比对 35 条禁用词（中文 27 + 英文 8），未命中"
+        },
+        {
+          "code": "CH-HOMO",
+          "label": "谐音歧义",
+          "status": "PASS",
+          "conclusion": "无",
+          "basis": "读音与现有栏目及常见负面词不构成谐音，拼音 zhaomutai 唯一"
+        },
+        {
+          "code": "CH-MARK",
+          "label": "商标初查",
+          "status": "PASS",
+          "conclusion": "初查未见同名",
+          "basis": "规则化冲突词表 28 条双向比对未命中；正式注册前仍需官方检索"
+        },
+        {
+          "code": "CH-HANDLE",
+          "label": "域名与账号初查",
+          "status": "PASS",
+          "conclusion": "slug 可用",
+          "basis": "zhaomutai（9 字符）未在占用样例清单"
+        },
+        {
+          "code": "CH-DUP",
+          "label": "与现有栏目重名",
+          "status": "PASS",
+          "conclusion": "无",
+          "basis": "与 6 个栏目名及另外 17 个候选逐一比对，无重名与子串包含"
+        }
+      ],
+      "failed": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "S6-B",
+      "section_id": "S6",
+      "section_name": "招商合作",
+      "name_zh": "入驻通",
+      "name_en": "Move-in",
+      "pinyin": "ru zhu tong",
+      "slug": "ruzhutong",
+      "style": "descriptive",
+      "rationale": "入驻通表示入驻流程的办理入口，通表示通道。",
+      "checks": [
+        {
+          "code": "CH-LEN",
+          "label": "字数与中英对应",
+          "status": "PASS",
+          "conclusion": "合规",
+          "basis": "中文 3 字，英文 1 词 7 字符，非拼音转写"
+        },
+        {
+          "code": "CH-BAN",
+          "label": "违禁词命中",
+          "status": "PASS",
+          "conclusion": "0 命中",
+          "basis": "逐条比对 35 条禁用词（中文 27 + 英文 8），未命中"
+        },
+        {
+          "code": "CH-HOMO",
+          "label": "谐音歧义",
+          "status": "PASS",
+          "conclusion": "无",
+          "basis": "读音与现有栏目及常见负面词不构成谐音，拼音 ruzhutong 唯一"
+        },
+        {
+          "code": "CH-MARK",
+          "label": "商标初查",
+          "status": "PASS",
+          "conclusion": "初查未见同名",
+          "basis": "规则化冲突词表 28 条双向比对未命中；正式注册前仍需官方检索"
+        },
+        {
+          "code": "CH-HANDLE",
+          "label": "域名与账号初查",
+          "status": "PASS",
+          "conclusion": "slug 可用",
+          "basis": "ruzhutong（9 字符）未在占用样例清单"
+        },
+        {
+          "code": "CH-DUP",
+          "label": "与现有栏目重名",
+          "status": "PASS",
+          "conclusion": "无",
+          "basis": "与 6 个栏目名及另外 17 个候选逐一比对，无重名与子串包含"
+        }
+      ],
+      "failed": [],
+      "verdict": "PASS"
+    },
+    {
+      "id": "S6-C",
+      "section_id": "S6",
+      "section_name": "招商合作",
+      "name_zh": "来场",
+      "name_en": "Arrival",
+      "pinyin": "lai chang",
+      "slug": "laichang",
+      "style": "evocative",
+      "rationale": "两字短名，指向到访与入驻，需副标题说明指招商合作。",
+      "checks": [
+        {
+          "code": "CH-LEN",
+          "label": "字数与中英对应",
+          "status": "PASS",
+          "conclusion": "合规",
+          "basis": "中文 2 字，英文 1 词 7 字符，非拼音转写"
+        },
+        {
+          "code": "CH-BAN",
+          "label": "违禁词命中",
+          "status": "PASS",
+          "conclusion": "0 命中",
+          "basis": "逐条比对 35 条禁用词（中文 27 + 英文 8），未命中"
+        },
+        {
+          "code": "CH-HOMO",
+          "label": "谐音歧义",
+          "status": "PASS",
+          "conclusion": "无",
+          "basis": "读音与现有栏目及常见负面词不构成谐音，拼音 laichang 唯一"
+        },
+        {
+          "code": "CH-MARK",
+          "label": "商标初查",
+          "status": "PASS",
+          "conclusion": "初查未见同名",
+          "basis": "规则化冲突词表 28 条双向比对未命中；正式注册前仍需官方检索"
+        },
+        {
+          "code": "CH-HANDLE",
+          "label": "域名与账号初查",
+          "status": "PASS",
+          "conclusion": "slug 可用",
+          "basis": "laichang（8 字符）未在占用样例清单"
+        },
+        {
+          "code": "CH-DUP",
+          "label": "与现有栏目重名",
+          "status": "PASS",
+          "conclusion": "无",
+          "basis": "与 6 个栏目名及另外 17 个候选逐一比对，无重名与子串包含"
+        }
+      ],
+      "failed": [],
+      "verdict": "PASS"
+    }
+  ]
+}

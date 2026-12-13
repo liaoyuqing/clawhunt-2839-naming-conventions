@@ -1,0 +1,66 @@
+{
+  "version": "2.0.0",
+  "note": "同音风险表：候选名拼音序列（去空格、小写）与表中序列完全相等或编辑距离不大于 1 即判为谐音风险。",
+  "sequences": [
+    {
+      "pinyin": "baozheng",
+      "meaning": "保证",
+      "category": "absolute"
+    },
+    {
+      "pinyin": "baoben",
+      "meaning": "保本",
+      "category": "financial_guarantee"
+    },
+    {
+      "pinyin": "lingfengxian",
+      "meaning": "零风险",
+      "category": "absolute"
+    },
+    {
+      "pinyin": "wufengxian",
+      "meaning": "无风险",
+      "category": "absolute"
+    },
+    {
+      "pinyin": "weiyi",
+      "meaning": "唯一",
+      "category": "hyperbolic"
+    },
+    {
+      "pinyin": "diyi",
+      "meaning": "第一",
+      "category": "hyperbolic"
+    },
+    {
+      "pinyin": "zuihao",
+      "meaning": "最好",
+      "category": "hyperbolic"
+    },
+    {
+      "pinyin": "dingji",
+      "meaning": "顶级",
+      "category": "hyperbolic"
+    },
+    {
+      "pinyin": "shouyi",
+      "meaning": "收益",
+      "category": "financial_guarantee"
+    },
+    {
+      "pinyin": "baozhang",
+      "meaning": "保障",
+      "category": "financial_guarantee"
+    },
+    {
+      "pinyin": "quanfugai",
+      "meaning": "全覆盖",
+      "category": "absolute"
+    },
+    {
+      "pinyin": "zhuanying",
+      "meaning": "稳赚",
+      "category": "financial_guarantee"
+    }
+  ]
+}

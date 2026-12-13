@@ -1,0 +1,17 @@
+{
+  "version": "2.0.0",
+  "note": "域名与社媒账号初检的占用样例清单（虚构），真实项目需以注册商与平台查询结果替换。",
+  "slug_rule": "拼音去空格小写，4-20 位，首字符为字母，仅含小写字母与数字。",
+  "handles": [
+    "huiyuan",
+    "membercard",
+    "kanban",
+    "shouce",
+    "luopan",
+    "zhipu",
+    "tongxun",
+    "guanwei",
+    "yinjian",
+    "lianmai2"
+  ]
+}
