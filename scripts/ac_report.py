@@ -86,7 +86,7 @@ def main() -> int:
     print("assertions=%d failed=%d result=%s" % (len(lines), failed, "PASS" if failed == 0 else "FAIL"))
     REPORT.parent.mkdir(parents=True, exist_ok=True)
     REPORT.write_text("\n".join(lines) + "\n\nassertions=%d failed=%d result=%s\n" % (
-        len(lines), failed, "PASS" if failed == 0 else "FAIL"), encoding="utf-8")
+        len(lines), failed, "PASS" if failed == 0 else "FAIL"), encoding="utf-8", newline="\n")
     return 0 if failed == 0 else 2
 
 

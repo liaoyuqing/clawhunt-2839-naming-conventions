@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import importlib.util
 import json
+import os
 import subprocess
 import sys
 from pathlib import Path
@@ -81,9 +82,12 @@ def test_generated_files_are_current():
 
 
 def test_check_mode_exits_zero():
+    # The child prints Chinese section names; pin its stdio encoding so the
+    # capture does not depend on the console codepage (cp936 on Windows).
+    env = dict(os.environ, PYTHONIOENCODING="utf-8", PYTHONUTF8="1")
     result = subprocess.run(
         [sys.executable, str(ROOT / "scripts" / "selfcheck.py"), "--check"],
-        capture_output=True, text=True, encoding="utf-8")
+        capture_output=True, text=True, encoding="utf-8", errors="replace", env=env)
     assert result.returncode == 0, result.stdout + result.stderr
     assert "0 stale files" in result.stdout
 

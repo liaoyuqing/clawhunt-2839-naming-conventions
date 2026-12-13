@@ -11,5 +11,5 @@ tests/test_selfcheck.py::test_check_mode_exits_zero PASSED               [ 75%]
 tests/test_selfcheck.py::test_negative_fixture_fails_each_check PASSED   [ 87%]
 tests/test_selfcheck.py::test_docs_citing_counts PASSED                  [100%]
 
-============================== 8 passed in 0.26s ==============================
+============================== 8 passed in 0.15s ==============================
 exit_code=0
